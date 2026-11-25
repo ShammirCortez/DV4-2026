@@ -1,0 +1,2340 @@
+county,property_type,year,rent_month
+Carlow,All property types,2008,753.1675
+Carlow,All property types,2009,692.2925
+Carlow,All property types,2010,647.5925
+Carlow,All property types,2011,623.4725
+Carlow,All property types,2012,615.29
+Carlow,All property types,2013,595.1925
+Carlow,All property types,2014,600.8
+Carlow,All property types,2015,627.4275
+Carlow,All property types,2016,661.395
+Carlow,All property types,2017,711.5675
+Carlow,All property types,2018,759.015
+Carlow,All property types,2019,812.135
+Carlow,All property types,2020,855.205
+Carlow,All property types,2021,904.755
+Carlow,All property types,2022,985.5775
+Carlow,All property types,2023,1065.15
+Carlow,All property types,2024,1157.8899999999999
+Carlow,All property types,2025,1275.83
+Carlow,Apartment,2008,701.79
+Carlow,Apartment,2009,662.995
+Carlow,Apartment,2010,617.5925
+Carlow,Apartment,2011,599.5975
+Carlow,Apartment,2012,600.1625
+Carlow,Apartment,2013,552.9525
+Carlow,Apartment,2014,580.51
+Carlow,Apartment,2015,604.19
+Carlow,Apartment,2016,617.7725
+Carlow,Apartment,2017,661.9775
+Carlow,Apartment,2018,728.17
+Carlow,Apartment,2019,779.605
+Carlow,Apartment,2020,808.1424999999999
+Carlow,Apartment,2021,853.175
+Carlow,Apartment,2022,933.9300000000001
+Carlow,Apartment,2023,941.7275
+Carlow,Apartment,2024,1045.67
+Carlow,Apartment,2025,1145.7525
+Carlow,Detached house,2008,914.8875
+Carlow,Detached house,2009,724.0
+Carlow,Detached house,2010,696.235
+Carlow,Detached house,2011,681.48
+Carlow,Detached house,2012,675.7475
+Carlow,Detached house,2013,647.9300000000001
+Carlow,Detached house,2014,664.155
+Carlow,Detached house,2015,706.4675
+Carlow,Detached house,2016,744.22
+Carlow,Detached house,2017,820.24
+Carlow,Detached house,2018,856.1925
+Carlow,Detached house,2019,876.7575
+Carlow,Detached house,2020,954.01
+Carlow,Detached house,2021,1021.9425
+Carlow,Detached house,2022,1093.6225
+Carlow,Detached house,2023,1256.885
+Carlow,Detached house,2024,1314.5175
+Carlow,Detached house,2025,1526.3475
+Carlow,Semi detached house,2008,768.45
+Carlow,Semi detached house,2009,711.1725
+Carlow,Semi detached house,2010,666.5074999999999
+Carlow,Semi detached house,2011,637.725
+Carlow,Semi detached house,2012,626.3225
+Carlow,Semi detached house,2013,623.035
+Carlow,Semi detached house,2014,626.525
+Carlow,Semi detached house,2015,643.3075
+Carlow,Semi detached house,2016,688.025
+Carlow,Semi detached house,2017,742.05
+Carlow,Semi detached house,2018,786.4475
+Carlow,Semi detached house,2019,847.555
+Carlow,Semi detached house,2020,888.5125
+Carlow,Semi detached house,2021,925.7075
+Carlow,Semi detached house,2022,1011.3175
+Carlow,Semi detached house,2023,1100.515
+Carlow,Semi detached house,2024,1185.0325
+Carlow,Semi detached house,2025,1274.63
+Carlow,Terrace house,2008,739.9425
+Carlow,Terrace house,2009,699.7674999999999
+Carlow,Terrace house,2010,640.8125
+Carlow,Terrace house,2011,609.22
+Carlow,Terrace house,2012,591.5875
+Carlow,Terrace house,2013,572.4625
+Carlow,Terrace house,2014,558.815
+Carlow,Terrace house,2015,598.4575
+Carlow,Terrace house,2016,650.2575
+Carlow,Terrace house,2017,695.2574999999999
+Carlow,Terrace house,2018,719.2575
+Carlow,Terrace house,2019,776.4825000000001
+Carlow,Terrace house,2020,816.2925
+Carlow,Terrace house,2021,880.81
+Carlow,Terrace house,2022,976.8675000000001
+Carlow,Terrace house,2023,1092.1225
+Carlow,Terrace house,2024,1176.68
+Carlow,Terrace house,2025,1264.95
+Cavan,All property types,2008,578.525
+Cavan,All property types,2009,531.41
+Cavan,All property types,2010,482.9
+Cavan,All property types,2011,461.2025
+Cavan,All property types,2012,450.3275
+Cavan,All property types,2013,452.9275
+Cavan,All property types,2014,443.505
+Cavan,All property types,2015,471.69
+Cavan,All property types,2016,516.275
+Cavan,All property types,2017,560.2825
+Cavan,All property types,2018,591.8075
+Cavan,All property types,2019,638.4825
+Cavan,All property types,2020,668.5074999999999
+Cavan,All property types,2021,687.345
+Cavan,All property types,2022,768.9825000000001
+Cavan,All property types,2023,863.0575
+Cavan,All property types,2024,977.1075000000001
+Cavan,All property types,2025,1082.7475
+Cavan,Apartment,2008,547.09
+Cavan,Apartment,2009,489.1575
+Cavan,Apartment,2010,418.6875
+Cavan,Apartment,2011,394.635
+Cavan,Apartment,2012,384.97249999999997
+Cavan,Apartment,2013,406.15
+Cavan,Apartment,2014,401.6275
+Cavan,Apartment,2015,422.105
+Cavan,Apartment,2016,466.18
+Cavan,Apartment,2017,507.8575
+Cavan,Apartment,2018,524.4449999999999
+Cavan,Apartment,2019,580.4449999999999
+Cavan,Apartment,2020,613.6775
+Cavan,Apartment,2021,646.8475000000001
+Cavan,Apartment,2022,727.965
+Cavan,Apartment,2023,810.23
+Cavan,Apartment,2024,942.7425000000001
+Cavan,Apartment,2025,1015.8675000000001
+Cavan,Detached house,2008,622.1525
+Cavan,Detached house,2009,572.7975
+Cavan,Detached house,2010,542.1625
+Cavan,Detached house,2011,510.125
+Cavan,Detached house,2012,497.085
+Cavan,Detached house,2013,500.35
+Cavan,Detached house,2014,484.03
+Cavan,Detached house,2015,513.0825
+Cavan,Detached house,2016,556.575
+Cavan,Detached house,2017,601.27
+Cavan,Detached house,2018,632.4525
+Cavan,Detached house,2019,675.0975
+Cavan,Detached house,2020,703.4275
+Cavan,Detached house,2021,718.4725
+Cavan,Detached house,2022,818.21
+Cavan,Detached house,2023,898.1725
+Cavan,Detached house,2024,1015.8525
+Cavan,Detached house,2025,1114.42
+Cavan,Semi detached house,2008,606.4925000000001
+Cavan,Semi detached house,2009,553.1775
+Cavan,Semi detached house,2010,505.4575
+Cavan,Semi detached house,2011,479.3675
+Cavan,Semi detached house,2012,470.7475
+Cavan,Semi detached house,2013,464.4225
+Cavan,Semi detached house,2014,463.4925
+Cavan,Semi detached house,2015,495.4975
+Cavan,Semi detached house,2016,544.3425
+Cavan,Semi detached house,2017,602.57
+Cavan,Semi detached house,2018,650.5725
+Cavan,Semi detached house,2019,698.0325
+Cavan,Semi detached house,2020,736.375
+Cavan,Semi detached house,2021,740.7125000000001
+Cavan,Semi detached house,2022,823.78
+Cavan,Semi detached house,2023,928.1875
+Cavan,Semi detached house,2024,1031.9725
+Cavan,Semi detached house,2025,1161.945
+Cavan,Terrace house,2008,544.74
+Cavan,Terrace house,2009,502.3175
+Cavan,Terrace house,2010,464.65
+Cavan,Terrace house,2011,435.8625
+Cavan,Terrace house,2012,418.505
+Cavan,Terrace house,2013,436.9325
+Cavan,Terrace house,2014,427.3725
+Cavan,Terrace house,2015,472.45
+Cavan,Terrace house,2016,517.1800000000001
+Cavan,Terrace house,2017,532.0875
+Cavan,Terrace house,2018,571.3375
+Cavan,Terrace house,2019,622.8325
+Cavan,Terrace house,2020,645.865
+Cavan,Terrace house,2021,657.0775
+Cavan,Terrace house,2022,725.46
+Cavan,Terrace house,2023,837.625
+Cavan,Terrace house,2024,963.2225
+Cavan,Terrace house,2025,1045.56
+Clare,All property types,2008,709.99
+Clare,All property types,2009,648.04
+Clare,All property types,2010,589.2574999999999
+Clare,All property types,2011,551.73
+Clare,All property types,2012,533.9625
+Clare,All property types,2013,529.295
+Clare,All property types,2014,529.9300000000001
+Clare,All property types,2015,541.27
+Clare,All property types,2016,582.6475
+Clare,All property types,2017,636.7375
+Clare,All property types,2018,682.14
+Clare,All property types,2019,726.8675000000001
+Clare,All property types,2020,752.96
+Clare,All property types,2021,790.65
+Clare,All property types,2022,865.0074999999999
+Clare,All property types,2023,946.45
+Clare,All property types,2024,1058.9575
+Clare,All property types,2025,1153.3000000000002
+Clare,Apartment,2008,667.03
+Clare,Apartment,2009,590.91
+Clare,Apartment,2010,529.13
+Clare,Apartment,2011,491.0475
+Clare,Apartment,2012,472.8325
+Clare,Apartment,2013,471.6275
+Clare,Apartment,2014,479.97249999999997
+Clare,Apartment,2015,498.135
+Clare,Apartment,2016,516.4425
+Clare,Apartment,2017,572.0699999999999
+Clare,Apartment,2018,622.2950000000001
+Clare,Apartment,2019,682.0775
+Clare,Apartment,2020,701.8924999999999
+Clare,Apartment,2021,744.02
+Clare,Apartment,2022,805.56
+Clare,Apartment,2023,882.265
+Clare,Apartment,2024,994.6949999999999
+Clare,Apartment,2025,1086.05
+Clare,Detached house,2008,742.9275
+Clare,Detached house,2009,695.4775
+Clare,Detached house,2010,633.0675
+Clare,Detached house,2011,590.8525
+Clare,Detached house,2012,575.3149999999999
+Clare,Detached house,2013,574.5725
+Clare,Detached house,2014,575.5125
+Clare,Detached house,2015,572.0325
+Clare,Detached house,2016,619.6025
+Clare,Detached house,2017,688.6225
+Clare,Detached house,2018,710.9575
+Clare,Detached house,2019,747.845
+Clare,Detached house,2020,776.5125
+Clare,Detached house,2021,805.1675
+Clare,Detached house,2022,884.6175000000001
+Clare,Detached house,2023,969.5175
+Clare,Detached house,2024,1061.305
+Clare,Detached house,2025,1156.6275
+Clare,Semi detached house,2008,745.51
+Clare,Semi detached house,2009,679.31
+Clare,Semi detached house,2010,618.1575
+Clare,Semi detached house,2011,581.6175000000001
+Clare,Semi detached house,2012,562.8175
+Clare,Semi detached house,2013,550.37
+Clare,Semi detached house,2014,554.3725
+Clare,Semi detached house,2015,576.3475
+Clare,Semi detached house,2016,629.0225
+Clare,Semi detached house,2017,679.54
+Clare,Semi detached house,2018,741.3125
+Clare,Semi detached house,2019,784.16
+Clare,Semi detached house,2020,830.1875
+Clare,Semi detached house,2021,880.3825
+Clare,Semi detached house,2022,976.6875
+Clare,Semi detached house,2023,1062.575
+Clare,Semi detached house,2024,1216.6375
+Clare,Semi detached house,2025,1336.8575
+Clare,Terrace house,2008,707.225
+Clare,Terrace house,2009,651.03
+Clare,Terrace house,2010,588.9525
+Clare,Terrace house,2011,545.26
+Clare,Terrace house,2012,521.675
+Clare,Terrace house,2013,511.3825
+Clare,Terrace house,2014,515.8025
+Clare,Terrace house,2015,528.98
+Clare,Terrace house,2016,570.6125
+Clare,Terrace house,2017,618.675
+Clare,Terrace house,2018,668.4125
+Clare,Terrace house,2019,709.3225
+Clare,Terrace house,2020,736.53
+Clare,Terrace house,2021,785.685
+Clare,Terrace house,2022,862.885
+Clare,Terrace house,2023,965.8025
+Clare,Terrace house,2024,1095.905
+Clare,Terrace house,2025,1163.7375
+Cork,All property types,2008,913.305
+Cork,All property types,2009,832.79
+Cork,All property types,2010,758.0675
+Cork,All property types,2011,724.985
+Cork,All property types,2012,717.935
+Cork,All property types,2013,730.1675
+Cork,All property types,2014,761.985
+Cork,All property types,2015,801.0025
+Cork,All property types,2016,874.98
+Cork,All property types,2017,955.2
+Cork,All property types,2018,1017.3599999999999
+Cork,All property types,2019,1068.2075
+Cork,All property types,2020,1105.77
+Cork,All property types,2021,1146.3775
+Cork,All property types,2022,1209.65
+Cork,All property types,2023,1279.065
+Cork,All property types,2024,1385.2325
+Cork,All property types,2025,1513.955
+Cork,Apartment,2008,892.0899999999999
+Cork,Apartment,2009,811.3425
+Cork,Apartment,2010,733.1975
+Cork,Apartment,2011,703.4525
+Cork,Apartment,2012,700.12
+Cork,Apartment,2013,724.775
+Cork,Apartment,2014,779.77
+Cork,Apartment,2015,794.1125
+Cork,Apartment,2016,871.4449999999999
+Cork,Apartment,2017,958.0325
+Cork,Apartment,2018,1011.2075
+Cork,Apartment,2019,1051.5375
+Cork,Apartment,2020,1089.8775
+Cork,Apartment,2021,1121.4125
+Cork,Apartment,2022,1160.8
+Cork,Apartment,2023,1208.1325
+Cork,Apartment,2024,1288.5149999999999
+Cork,Apartment,2025,1393.46
+Cork,Detached house,2008,963.92
+Cork,Detached house,2009,870.0250000000001
+Cork,Detached house,2010,795.3725
+Cork,Detached house,2011,764.9725
+Cork,Detached house,2012,752.3275
+Cork,Detached house,2013,750.64
+Cork,Detached house,2014,777.5775
+Cork,Detached house,2015,816.47
+Cork,Detached house,2016,871.7175
+Cork,Detached house,2017,950.085
+Cork,Detached house,2018,1001.52
+Cork,Detached house,2019,1051.22
+Cork,Detached house,2020,1063.8925
+Cork,Detached house,2021,1107.4299999999998
+Cork,Detached house,2022,1195.7875
+Cork,Detached house,2023,1286.1775
+Cork,Detached house,2024,1416.825
+Cork,Detached house,2025,1569.485
+Cork,Semi detached house,2008,944.955
+Cork,Semi detached house,2009,860.09
+Cork,Semi detached house,2010,783.8475
+Cork,Semi detached house,2011,755.6625
+Cork,Semi detached house,2012,753.1175000000001
+Cork,Semi detached house,2013,764.1
+Cork,Semi detached house,2014,780.175
+Cork,Semi detached house,2015,840.4225
+Cork,Semi detached house,2016,916.4449999999999
+Cork,Semi detached house,2017,987.4200000000001
+Cork,Semi detached house,2018,1057.2475
+Cork,Semi detached house,2019,1121.1375
+Cork,Semi detached house,2020,1156.575
+Cork,Semi detached house,2021,1200.2475
+Cork,Semi detached house,2022,1285.3025
+Cork,Semi detached house,2023,1379.5125
+Cork,Semi detached house,2024,1528.385
+Cork,Semi detached house,2025,1671.7125
+Cork,Terrace house,2008,935.62
+Cork,Terrace house,2009,849.1324999999999
+Cork,Terrace house,2010,767.9925000000001
+Cork,Terrace house,2011,736.3625
+Cork,Terrace house,2012,727.0675
+Cork,Terrace house,2013,735.175
+Cork,Terrace house,2014,745.69
+Cork,Terrace house,2015,804.7
+Cork,Terrace house,2016,893.0725
+Cork,Terrace house,2017,971.6725
+Cork,Terrace house,2018,1040.9475
+Cork,Terrace house,2019,1099.625
+Cork,Terrace house,2020,1154.01
+Cork,Terrace house,2021,1202.5625
+Cork,Terrace house,2022,1277.3575
+Cork,Terrace house,2023,1356.2675
+Cork,Terrace house,2024,1471.665
+Cork,Terrace house,2025,1611.6725
+Donegal,All property types,2008,577.29
+Donegal,All property types,2009,543.9175
+Donegal,All property types,2010,517.5425
+Donegal,All property types,2011,480.9475
+Donegal,All property types,2012,462.355
+Donegal,All property types,2013,445.0175
+Donegal,All property types,2014,438.77
+Donegal,All property types,2015,454.4775
+Donegal,All property types,2016,481.275
+Donegal,All property types,2017,519.4125
+Donegal,All property types,2018,548.3925
+Donegal,All property types,2019,567.2225000000001
+Donegal,All property types,2020,587.575
+Donegal,All property types,2021,612.5799999999999
+Donegal,All property types,2022,682.4275
+Donegal,All property types,2023,777.135
+Donegal,All property types,2024,879.9825000000001
+Donegal,All property types,2025,973.59
+Donegal,Apartment,2008,519.0675
+Donegal,Apartment,2009,484.77750000000003
+Donegal,Apartment,2010,457.15
+Donegal,Apartment,2011,419.575
+Donegal,Apartment,2012,418.485
+Donegal,Apartment,2013,402.45
+Donegal,Apartment,2014,391.62
+Donegal,Apartment,2015,401.15
+Donegal,Apartment,2016,431.3525
+Donegal,Apartment,2017,473.88250000000005
+Donegal,Apartment,2018,501.54
+Donegal,Apartment,2019,520.8249999999999
+Donegal,Apartment,2020,542.7325
+Donegal,Apartment,2021,572.1175
+Donegal,Apartment,2022,626.3375
+Donegal,Apartment,2023,698.755
+Donegal,Apartment,2024,800.2375
+Donegal,Apartment,2025,882.5
+Donegal,Detached house,2008,614.7775
+Donegal,Detached house,2009,577.185
+Donegal,Detached house,2010,546.0975
+Donegal,Detached house,2011,513.74
+Donegal,Detached house,2012,499.49
+Donegal,Detached house,2013,479.3925
+Donegal,Detached house,2014,475.28
+Donegal,Detached house,2015,494.455
+Donegal,Detached house,2016,512.555
+Donegal,Detached house,2017,542.5675
+Donegal,Detached house,2018,570.5375
+Donegal,Detached house,2019,586.7325000000001
+Donegal,Detached house,2020,610.5325
+Donegal,Detached house,2021,638.2125
+Donegal,Detached house,2022,703.8325
+Donegal,Detached house,2023,795.9525
+Donegal,Detached house,2024,888.435
+Donegal,Detached house,2025,985.0225
+Donegal,Semi detached house,2008,609.38
+Donegal,Semi detached house,2009,571.37
+Donegal,Semi detached house,2010,538.875
+Donegal,Semi detached house,2011,499.8775
+Donegal,Semi detached house,2012,473.52
+Donegal,Semi detached house,2013,458.68
+Donegal,Semi detached house,2014,460.90250000000003
+Donegal,Semi detached house,2015,476.02750000000003
+Donegal,Semi detached house,2016,508.63750000000005
+Donegal,Semi detached house,2017,550.7325
+Donegal,Semi detached house,2018,586.795
+Donegal,Semi detached house,2019,609.27
+Donegal,Semi detached house,2020,632.3675000000001
+Donegal,Semi detached house,2021,656.905
+Donegal,Semi detached house,2022,740.8775
+Donegal,Semi detached house,2023,858.275
+Donegal,Semi detached house,2024,984.3375
+Donegal,Semi detached house,2025,1070.4225000000001
+Donegal,Terrace house,2008,542.5074999999999
+Donegal,Terrace house,2009,519.9775
+Donegal,Terrace house,2010,503.15999999999997
+Donegal,Terrace house,2011,460.0
+Donegal,Terrace house,2012,441.1925
+Donegal,Terrace house,2013,427.135
+Donegal,Terrace house,2014,412.84000000000003
+Donegal,Terrace house,2015,431.325
+Donegal,Terrace house,2016,451.3125
+Donegal,Terrace house,2017,482.1325
+Donegal,Terrace house,2018,513.6850000000001
+Donegal,Terrace house,2019,528.3125
+Donegal,Terrace house,2020,549.69
+Donegal,Terrace house,2021,580.39
+Donegal,Terrace house,2022,650.3275
+Donegal,Terrace house,2023,711.2025
+Donegal,Terrace house,2024,774.815
+Donegal,Terrace house,2025,886.145
+Dublin,All property types,2008,1299.3775
+Dublin,All property types,2009,1163.425
+Dublin,All property types,2010,1037.13
+Dublin,All property types,2011,1007.2875
+Dublin,All property types,2012,1024.5325
+Dublin,All property types,2013,1061.105
+Dublin,All property types,2014,1151.25
+Dublin,All property types,2015,1259.2475
+Dublin,All property types,2016,1352.105
+Dublin,All property types,2017,1471.585
+Dublin,All property types,2018,1593.185
+Dublin,All property types,2019,1678.66
+Dublin,All property types,2020,1722.4025000000001
+Dublin,All property types,2021,1746.845
+Dublin,All property types,2022,1833.4925
+Dublin,All property types,2023,1934.9075
+Dublin,All property types,2024,2045.5675
+Dublin,All property types,2025,2139.3050000000003
+Dublin,Apartment,2008,1287.2625
+Dublin,Apartment,2009,1150.095
+Dublin,Apartment,2010,1004.155
+Dublin,Apartment,2011,989.2275
+Dublin,Apartment,2012,1020.0925
+Dublin,Apartment,2013,1063.2925
+Dublin,Apartment,2014,1156.245
+Dublin,Apartment,2015,1270.72
+Dublin,Apartment,2016,1355.5675
+Dublin,Apartment,2017,1475.8274999999999
+Dublin,Apartment,2018,1585.1175
+Dublin,Apartment,2019,1670.4325
+Dublin,Apartment,2020,1714.635
+Dublin,Apartment,2021,1741.7325
+Dublin,Apartment,2022,1836.2775000000001
+Dublin,Apartment,2023,1937.5475000000001
+Dublin,Apartment,2024,2045.7175000000002
+Dublin,Apartment,2025,2130.6825
+Dublin,Detached house,2008,1789.98
+Dublin,Detached house,2009,1621.9225000000001
+Dublin,Detached house,2010,1462.035
+Dublin,Detached house,2011,1431.81
+Dublin,Detached house,2012,1486.2575000000002
+Dublin,Detached house,2013,1521.77
+Dublin,Detached house,2014,1673.8525
+Dublin,Detached house,2015,1833.56
+Dublin,Detached house,2016,1967.2275
+Dublin,Detached house,2017,2104.4624999999996
+Dublin,Detached house,2018,2230.915
+Dublin,Detached house,2019,2325.2925
+Dublin,Detached house,2020,2423.8599999999997
+Dublin,Detached house,2021,2443.1549999999997
+Dublin,Detached house,2022,2554.7475
+Dublin,Detached house,2023,2704.6800000000003
+Dublin,Detached house,2024,2880.105
+Dublin,Detached house,2025,3054.9875
+Dublin,Semi detached house,2008,1455.0549999999998
+Dublin,Semi detached house,2009,1305.3225
+Dublin,Semi detached house,2010,1167.0825
+Dublin,Semi detached house,2011,1144.7125
+Dublin,Semi detached house,2012,1156.5825
+Dublin,Semi detached house,2013,1192.5124999999998
+Dublin,Semi detached house,2014,1280.1775
+Dublin,Semi detached house,2015,1398.1125
+Dublin,Semi detached house,2016,1513.245
+Dublin,Semi detached house,2017,1648.64
+Dublin,Semi detached house,2018,1797.1625
+Dublin,Semi detached house,2019,1905.175
+Dublin,Semi detached house,2020,1958.8375
+Dublin,Semi detached house,2021,2011.1575
+Dublin,Semi detached house,2022,2092.6875
+Dublin,Semi detached house,2023,2209.98
+Dublin,Semi detached house,2024,2366.9625
+Dublin,Semi detached house,2025,2539.3500000000004
+Dublin,Terrace house,2008,1409.78
+Dublin,Terrace house,2009,1260.9025
+Dublin,Terrace house,2010,1133.6075
+Dublin,Terrace house,2011,1094.41
+Dublin,Terrace house,2012,1102.105
+Dublin,Terrace house,2013,1132.435
+Dublin,Terrace house,2014,1215.98
+Dublin,Terrace house,2015,1326.7849999999999
+Dublin,Terrace house,2016,1434.31
+Dublin,Terrace house,2017,1558.015
+Dublin,Terrace house,2018,1717.55
+Dublin,Terrace house,2019,1822.2225
+Dublin,Terrace house,2020,1872.425
+Dublin,Terrace house,2021,1916.6025
+Dublin,Terrace house,2022,2003.6799999999998
+Dublin,Terrace house,2023,2129.5675
+Dublin,Terrace house,2024,2281.1875
+Dublin,Terrace house,2025,2401.0074999999997
+Galway,All property types,2008,850.8075
+Galway,All property types,2009,790.99
+Galway,All property types,2010,731.365
+Galway,All property types,2011,716.3375
+Galway,All property types,2012,718.965
+Galway,All property types,2013,720.625
+Galway,All property types,2014,743.9425
+Galway,All property types,2015,795.8125
+Galway,All property types,2016,865.0575
+Galway,All property types,2017,928.165
+Galway,All property types,2018,995.9449999999999
+Galway,All property types,2019,1064.77
+Galway,All property types,2020,1108.7375000000002
+Galway,All property types,2021,1160.9475
+Galway,All property types,2022,1233.7925
+Galway,All property types,2023,1326.6950000000002
+Galway,All property types,2024,1466.49
+Galway,All property types,2025,1607.5349999999999
+Galway,Apartment,2008,836.36
+Galway,Apartment,2009,785.975
+Galway,Apartment,2010,727.0475
+Galway,Apartment,2011,712.7574999999999
+Galway,Apartment,2012,718.4075
+Galway,Apartment,2013,721.305
+Galway,Apartment,2014,747.3475
+Galway,Apartment,2015,795.5725
+Galway,Apartment,2016,872.2625
+Galway,Apartment,2017,927.3675000000001
+Galway,Apartment,2018,992.855
+Galway,Apartment,2019,1060.21
+Galway,Apartment,2020,1096.6575
+Galway,Apartment,2021,1135.085
+Galway,Apartment,2022,1176.97
+Galway,Apartment,2023,1268.5900000000001
+Galway,Apartment,2024,1397.8775
+Galway,Apartment,2025,1514.1625
+Galway,Detached house,2008,875.1625
+Galway,Detached house,2009,795.1825
+Galway,Detached house,2010,733.815
+Galway,Detached house,2011,707.2950000000001
+Galway,Detached house,2012,706.23
+Galway,Detached house,2013,707.23
+Galway,Detached house,2014,718.3775
+Galway,Detached house,2015,758.8924999999999
+Galway,Detached house,2016,812.6324999999999
+Galway,Detached house,2017,884.1925
+Galway,Detached house,2018,951.06
+Galway,Detached house,2019,1026.4875000000002
+Galway,Detached house,2020,1080.8825
+Galway,Detached house,2021,1136.22
+Galway,Detached house,2022,1217.4275
+Galway,Detached house,2023,1322.525
+Galway,Detached house,2024,1478.3125
+Galway,Detached house,2025,1580.825
+Galway,Semi detached house,2008,864.75
+Galway,Semi detached house,2009,799.34
+Galway,Semi detached house,2010,737.4350000000001
+Galway,Semi detached house,2011,730.8625
+Galway,Semi detached house,2012,737.8375000000001
+Galway,Semi detached house,2013,735.4075
+Galway,Semi detached house,2014,761.4675
+Galway,Semi detached house,2015,819.7225
+Galway,Semi detached house,2016,884.6825
+Galway,Semi detached house,2017,952.76
+Galway,Semi detached house,2018,1034.57
+Galway,Semi detached house,2019,1102.5349999999999
+Galway,Semi detached house,2020,1150.2275
+Galway,Semi detached house,2021,1213.065
+Galway,Semi detached house,2022,1334.83
+Galway,Semi detached house,2023,1431.4325
+Galway,Semi detached house,2024,1580.075
+Galway,Semi detached house,2025,1778.4925
+Galway,Terrace house,2008,918.3
+Galway,Terrace house,2009,843.5250000000001
+Galway,Terrace house,2010,763.3375
+Galway,Terrace house,2011,752.1675
+Galway,Terrace house,2012,745.4425
+Galway,Terrace house,2013,752.8975
+Galway,Terrace house,2014,772.985
+Galway,Terrace house,2015,850.4725000000001
+Galway,Terrace house,2016,935.2049999999999
+Galway,Terrace house,2017,995.8575
+Galway,Terrace house,2018,1050.5275000000001
+Galway,Terrace house,2019,1125.715
+Galway,Terrace house,2020,1180.42
+Galway,Terrace house,2021,1257.8075
+Galway,Terrace house,2022,1337.1975
+Galway,Terrace house,2023,1447.8
+Galway,Terrace house,2024,1598.5125
+Galway,Terrace house,2025,1772.5625
+Kerry,All property types,2008,680.7475
+Kerry,All property types,2009,639.34
+Kerry,All property types,2010,587.8475
+Kerry,All property types,2011,559.9925000000001
+Kerry,All property types,2012,542.62
+Kerry,All property types,2013,544.075
+Kerry,All property types,2014,554.895
+Kerry,All property types,2015,575.975
+Kerry,All property types,2016,602.57
+Kerry,All property types,2017,638.7875
+Kerry,All property types,2018,689.1425
+Kerry,All property types,2019,729.235
+Kerry,All property types,2020,766.09
+Kerry,All property types,2021,796.6975
+Kerry,All property types,2022,870.91
+Kerry,All property types,2023,951.2125
+Kerry,All property types,2024,1060.9125
+Kerry,All property types,2025,1174.6575
+Kerry,Apartment,2008,590.8975
+Kerry,Apartment,2009,570.155
+Kerry,Apartment,2010,534.26
+Kerry,Apartment,2011,521.1925
+Kerry,Apartment,2012,502.5075
+Kerry,Apartment,2013,510.34000000000003
+Kerry,Apartment,2014,534.02
+Kerry,Apartment,2015,549.185
+Kerry,Apartment,2016,580.15
+Kerry,Apartment,2017,620.5350000000001
+Kerry,Apartment,2018,673.9675
+Kerry,Apartment,2019,710.835
+Kerry,Apartment,2020,754.3375
+Kerry,Apartment,2021,777.0975
+Kerry,Apartment,2022,839.9925000000001
+Kerry,Apartment,2023,901.0375
+Kerry,Apartment,2024,996.6800000000001
+Kerry,Apartment,2025,1116.5900000000001
+Kerry,Detached house,2008,720.8425
+Kerry,Detached house,2009,657.3875
+Kerry,Detached house,2010,602.235
+Kerry,Detached house,2011,576.0475
+Kerry,Detached house,2012,567.3050000000001
+Kerry,Detached house,2013,575.7275
+Kerry,Detached house,2014,581.0174999999999
+Kerry,Detached house,2015,602.19
+Kerry,Detached house,2016,625.3199999999999
+Kerry,Detached house,2017,656.2674999999999
+Kerry,Detached house,2018,705.8575
+Kerry,Detached house,2019,737.1975
+Kerry,Detached house,2020,772.715
+Kerry,Detached house,2021,821.56
+Kerry,Detached house,2022,889.9775
+Kerry,Detached house,2023,982.3175
+Kerry,Detached house,2024,1077.815
+Kerry,Detached house,2025,1189.4950000000001
+Kerry,Semi detached house,2008,756.6075
+Kerry,Semi detached house,2009,692.32
+Kerry,Semi detached house,2010,623.62
+Kerry,Semi detached house,2011,590.9125
+Kerry,Semi detached house,2012,573.15
+Kerry,Semi detached house,2013,571.14
+Kerry,Semi detached house,2014,584.3299999999999
+Kerry,Semi detached house,2015,605.235
+Kerry,Semi detached house,2016,633.045
+Kerry,Semi detached house,2017,671.8975
+Kerry,Semi detached house,2018,727.7525
+Kerry,Semi detached house,2019,774.245
+Kerry,Semi detached house,2020,801.64
+Kerry,Semi detached house,2021,826.87
+Kerry,Semi detached house,2022,904.5375
+Kerry,Semi detached house,2023,1003.1775
+Kerry,Semi detached house,2024,1140.705
+Kerry,Semi detached house,2025,1245.7925
+Kerry,Terrace house,2008,698.185
+Kerry,Terrace house,2009,651.61
+Kerry,Terrace house,2010,588.2975
+Kerry,Terrace house,2011,562.5625
+Kerry,Terrace house,2012,538.605
+Kerry,Terrace house,2013,532.335
+Kerry,Terrace house,2014,539.5025
+Kerry,Terrace house,2015,560.19
+Kerry,Terrace house,2016,597.5825
+Kerry,Terrace house,2017,631.3399999999999
+Kerry,Terrace house,2018,659.055
+Kerry,Terrace house,2019,716.395
+Kerry,Terrace house,2020,757.155
+Kerry,Terrace house,2021,799.4775
+Kerry,Terrace house,2022,890.125
+Kerry,Terrace house,2023,970.76
+Kerry,Terrace house,2024,1092.5525
+Kerry,Terrace house,2025,1223.9125
+Kildare,All property types,2008,1025.185
+Kildare,All property types,2009,932.255
+Kildare,All property types,2010,817.62
+Kildare,All property types,2011,789.7674999999999
+Kildare,All property types,2012,778.91
+Kildare,All property types,2013,786.5225
+Kildare,All property types,2014,839.1125
+Kildare,All property types,2015,930.9449999999999
+Kildare,All property types,2016,1014.3975
+Kildare,All property types,2017,1099.3775
+Kildare,All property types,2018,1165.3825000000002
+Kildare,All property types,2019,1216.335
+Kildare,All property types,2020,1284.4875000000002
+Kildare,All property types,2021,1320.8725
+Kildare,All property types,2022,1384.64
+Kildare,All property types,2023,1469.085
+Kildare,All property types,2024,1574.5774999999999
+Kildare,All property types,2025,1686.9125
+Kildare,Apartment,2008,929.6975
+Kildare,Apartment,2009,837.16
+Kildare,Apartment,2010,731.455
+Kildare,Apartment,2011,703.9325
+Kildare,Apartment,2012,691.4625
+Kildare,Apartment,2013,696.8725000000001
+Kildare,Apartment,2014,747.4975
+Kildare,Apartment,2015,831.325
+Kildare,Apartment,2016,913.345
+Kildare,Apartment,2017,994.72
+Kildare,Apartment,2018,1061.92
+Kildare,Apartment,2019,1114.325
+Kildare,Apartment,2020,1182.7375
+Kildare,Apartment,2021,1221.1925
+Kildare,Apartment,2022,1267.4375
+Kildare,Apartment,2023,1326.0425
+Kildare,Apartment,2024,1444.5625
+Kildare,Apartment,2025,1527.5
+Kildare,Detached house,2008,1188.5325
+Kildare,Detached house,2009,1074.3625
+Kildare,Detached house,2010,943.625
+Kildare,Detached house,2011,896.6675
+Kildare,Detached house,2012,904.485
+Kildare,Detached house,2013,914.87
+Kildare,Detached house,2014,1004.2425000000001
+Kildare,Detached house,2015,1133.2525
+Kildare,Detached house,2016,1213.675
+Kildare,Detached house,2017,1321.685
+Kildare,Detached house,2018,1380.2
+Kildare,Detached house,2019,1418.1375
+Kildare,Detached house,2020,1461.2675
+Kildare,Detached house,2021,1508.2425
+Kildare,Detached house,2022,1554.5225
+Kildare,Detached house,2023,1677.6225
+Kildare,Detached house,2024,1817.3225
+Kildare,Detached house,2025,1901.7825
+Kildare,Semi detached house,2008,1097.925
+Kildare,Semi detached house,2009,992.9625
+Kildare,Semi detached house,2010,871.335
+Kildare,Semi detached house,2011,846.5975
+Kildare,Semi detached house,2012,829.8175
+Kildare,Semi detached house,2013,836.23
+Kildare,Semi detached house,2014,887.425
+Kildare,Semi detached house,2015,991.6800000000001
+Kildare,Semi detached house,2016,1081.455
+Kildare,Semi detached house,2017,1167.085
+Kildare,Semi detached house,2018,1234.7175
+Kildare,Semi detached house,2019,1300.2424999999998
+Kildare,Semi detached house,2020,1365.55
+Kildare,Semi detached house,2021,1404.8025
+Kildare,Semi detached house,2022,1514.3175
+Kildare,Semi detached house,2023,1626.7150000000001
+Kildare,Semi detached house,2024,1731.3025
+Kildare,Semi detached house,2025,1919.8600000000001
+Kildare,Terrace house,2008,1032.275
+Kildare,Terrace house,2009,938.4375
+Kildare,Terrace house,2010,820.6275
+Kildare,Terrace house,2011,793.255
+Kildare,Terrace house,2012,778.5475
+Kildare,Terrace house,2013,791.66
+Kildare,Terrace house,2014,839.2574999999999
+Kildare,Terrace house,2015,906.1825
+Kildare,Terrace house,2016,982.085
+Kildare,Terrace house,2017,1074.0875
+Kildare,Terrace house,2018,1149.3325
+Kildare,Terrace house,2019,1192.815
+Kildare,Terrace house,2020,1301.9975
+Kildare,Terrace house,2021,1353.8700000000001
+Kildare,Terrace house,2022,1409.6925
+Kildare,Terrace house,2023,1518.9425
+Kildare,Terrace house,2024,1588.4025000000001
+Kildare,Terrace house,2025,1737.5975
+Kilkenny,All property types,2008,787.1625
+Kilkenny,All property types,2009,718.2625
+Kilkenny,All property types,2010,644.855
+Kilkenny,All property types,2011,603.95
+Kilkenny,All property types,2012,597.3775
+Kilkenny,All property types,2013,594.17
+Kilkenny,All property types,2014,609.1
+Kilkenny,All property types,2015,646.2875
+Kilkenny,All property types,2016,698.6475
+Kilkenny,All property types,2017,759.8
+Kilkenny,All property types,2018,821.3
+Kilkenny,All property types,2019,859.11
+Kilkenny,All property types,2020,859.6775
+Kilkenny,All property types,2021,868.085
+Kilkenny,All property types,2022,915.75
+Kilkenny,All property types,2023,994.2025
+Kilkenny,All property types,2024,1100.1775
+Kilkenny,All property types,2025,1188.3625
+Kilkenny,Apartment,2008,757.7950000000001
+Kilkenny,Apartment,2009,694.8425
+Kilkenny,Apartment,2010,604.5875
+Kilkenny,Apartment,2011,570.0124999999999
+Kilkenny,Apartment,2012,580.72
+Kilkenny,Apartment,2013,575.7275
+Kilkenny,Apartment,2014,598.29
+Kilkenny,Apartment,2015,630.9625
+Kilkenny,Apartment,2016,688.7425000000001
+Kilkenny,Apartment,2017,753.69
+Kilkenny,Apartment,2018,816.5074999999999
+Kilkenny,Apartment,2019,842.09
+Kilkenny,Apartment,2020,826.355
+Kilkenny,Apartment,2021,820.6800000000001
+Kilkenny,Apartment,2022,817.9100000000001
+Kilkenny,Apartment,2023,840.3149999999999
+Kilkenny,Apartment,2024,949.465
+Kilkenny,Apartment,2025,1077.405
+Kilkenny,Detached house,2008,797.6575
+Kilkenny,Detached house,2009,755.2425000000001
+Kilkenny,Detached house,2010,700.8175
+Kilkenny,Detached house,2011,627.65
+Kilkenny,Detached house,2012,627.2175
+Kilkenny,Detached house,2013,626.035
+Kilkenny,Detached house,2014,625.295
+Kilkenny,Detached house,2015,663.2025
+Kilkenny,Detached house,2016,714.4575
+Kilkenny,Detached house,2017,767.085
+Kilkenny,Detached house,2018,833.28
+Kilkenny,Detached house,2019,868.0175
+Kilkenny,Detached house,2020,871.585
+Kilkenny,Detached house,2021,883.1625
+Kilkenny,Detached house,2022,973.715
+Kilkenny,Detached house,2023,1089.415
+Kilkenny,Detached house,2024,1207.475
+Kilkenny,Detached house,2025,1249.1599999999999
+Kilkenny,Semi detached house,2008,821.4825
+Kilkenny,Semi detached house,2009,738.25
+Kilkenny,Semi detached house,2010,668.6424999999999
+Kilkenny,Semi detached house,2011,633.185
+Kilkenny,Semi detached house,2012,614.2875
+Kilkenny,Semi detached house,2013,614.405
+Kilkenny,Semi detached house,2014,625.9849999999999
+Kilkenny,Semi detached house,2015,668.4575
+Kilkenny,Semi detached house,2016,720.4575
+Kilkenny,Semi detached house,2017,789.9200000000001
+Kilkenny,Semi detached house,2018,851.0575
+Kilkenny,Semi detached house,2019,888.45
+Kilkenny,Semi detached house,2020,906.55
+Kilkenny,Semi detached house,2021,907.5525
+Kilkenny,Semi detached house,2022,937.8025
+Kilkenny,Semi detached house,2023,1001.645
+Kilkenny,Semi detached house,2024,1109.6725000000001
+Kilkenny,Semi detached house,2025,1221.2075
+Kilkenny,Terrace house,2008,782.8775
+Kilkenny,Terrace house,2009,711.73
+Kilkenny,Terrace house,2010,635.095
+Kilkenny,Terrace house,2011,594.515
+Kilkenny,Terrace house,2012,578.115
+Kilkenny,Terrace house,2013,573.7574999999999
+Kilkenny,Terrace house,2014,603.0725
+Kilkenny,Terrace house,2015,632.1275
+Kilkenny,Terrace house,2016,667.52
+Kilkenny,Terrace house,2017,727.9425
+Kilkenny,Terrace house,2018,792.9725
+Kilkenny,Terrace house,2019,832.54
+Kilkenny,Terrace house,2020,821.0450000000001
+Kilkenny,Terrace house,2021,849.63
+Kilkenny,Terrace house,2022,858.0775
+Kilkenny,Terrace house,2023,897.0575
+Kilkenny,Terrace house,2024,961.095
+Kilkenny,Terrace house,2025,1048.955
+Laois,All property types,2008,726.21
+Laois,All property types,2009,657.7525
+Laois,All property types,2010,576.2525
+Laois,All property types,2011,539.76
+Laois,All property types,2012,527.61
+Laois,All property types,2013,523.2825
+Laois,All property types,2014,539.4575
+Laois,All property types,2015,585.825
+Laois,All property types,2016,650.5425
+Laois,All property types,2017,718.2875
+Laois,All property types,2018,783.21
+Laois,All property types,2019,848.4375
+Laois,All property types,2020,877.5375
+Laois,All property types,2021,893.805
+Laois,All property types,2022,937.0725
+Laois,All property types,2023,981.7375
+Laois,All property types,2024,1088.395
+Laois,All property types,2025,1223.685
+Laois,Apartment,2008,660.3875
+Laois,Apartment,2009,595.8025
+Laois,Apartment,2010,507.075
+Laois,Apartment,2011,458.3725
+Laois,Apartment,2012,454.205
+Laois,Apartment,2013,455.875
+Laois,Apartment,2014,474.365
+Laois,Apartment,2015,529.8175
+Laois,Apartment,2016,579.9525
+Laois,Apartment,2017,645.56
+Laois,Apartment,2018,708.7075
+Laois,Apartment,2019,781.9449999999999
+Laois,Apartment,2020,802.8399999999999
+Laois,Apartment,2021,826.255
+Laois,Apartment,2022,866.5125
+Laois,Apartment,2023,907.51
+Laois,Apartment,2024,1013.385
+Laois,Apartment,2025,1144.865
+Laois,Detached house,2008,772.8775
+Laois,Detached house,2009,725.67
+Laois,Detached house,2010,628.2925
+Laois,Detached house,2011,585.5274999999999
+Laois,Detached house,2012,574.6675
+Laois,Detached house,2013,574.065
+Laois,Detached house,2014,596.0649999999999
+Laois,Detached house,2015,640.955
+Laois,Detached house,2016,711.3775
+Laois,Detached house,2017,779.2850000000001
+Laois,Detached house,2018,845.3075
+Laois,Detached house,2019,902.025
+Laois,Detached house,2020,918.845
+Laois,Detached house,2021,940.8575000000001
+Laois,Detached house,2022,975.3625
+Laois,Detached house,2023,1035.445
+Laois,Detached house,2024,1160.915
+Laois,Detached house,2025,1325.2825
+Laois,Semi detached house,2008,750.7025
+Laois,Semi detached house,2009,687.405
+Laois,Semi detached house,2010,603.6525
+Laois,Semi detached house,2011,571.36
+Laois,Semi detached house,2012,559.2925
+Laois,Semi detached house,2013,554.2075
+Laois,Semi detached house,2014,572.7325
+Laois,Semi detached house,2015,613.405
+Laois,Semi detached house,2016,676.1949999999999
+Laois,Semi detached house,2017,743.6575
+Laois,Semi detached house,2018,809.0375
+Laois,Semi detached house,2019,881.77
+Laois,Semi detached house,2020,929.88
+Laois,Semi detached house,2021,945.7875
+Laois,Semi detached house,2022,994.2674999999999
+Laois,Semi detached house,2023,1051.7075
+Laois,Semi detached house,2024,1160.1399999999999
+Laois,Semi detached house,2025,1277.0575000000001
+Laois,Terrace house,2008,725.5125
+Laois,Terrace house,2009,616.84
+Laois,Terrace house,2010,547.4625
+Laois,Terrace house,2011,525.03
+Laois,Terrace house,2012,508.4125
+Laois,Terrace house,2013,493.63
+Laois,Terrace house,2014,520.8625
+Laois,Terrace house,2015,571.23
+Laois,Terrace house,2016,624.895
+Laois,Terrace house,2017,689.935
+Laois,Terrace house,2018,761.7175
+Laois,Terrace house,2019,823.685
+Laois,Terrace house,2020,844.285
+Laois,Terrace house,2021,868.4925000000001
+Laois,Terrace house,2022,928.81
+Laois,Terrace house,2023,945.5575
+Laois,Terrace house,2024,1079.5874999999999
+Laois,Terrace house,2025,1213.2075
+Leitrim,All property types,2008,546.3325
+Leitrim,All property types,2009,499.9375
+Leitrim,All property types,2010,449.5625
+Leitrim,All property types,2011,417.775
+Leitrim,All property types,2012,402.1275
+Leitrim,All property types,2013,400.2925
+Leitrim,All property types,2014,410.855
+Leitrim,All property types,2015,434.27
+Leitrim,All property types,2016,461.3075
+Leitrim,All property types,2017,489.76
+Leitrim,All property types,2018,524.3499999999999
+Leitrim,All property types,2019,554.6
+Leitrim,All property types,2020,577.125
+Leitrim,All property types,2021,606.77
+Leitrim,All property types,2022,696.1875
+Leitrim,All property types,2023,765.0375
+Leitrim,All property types,2024,873.08
+Leitrim,All property types,2025,993.9549999999999
+Leitrim,Apartment,2008,507.605
+Leitrim,Apartment,2009,451.8425
+Leitrim,Apartment,2010,409.02
+Leitrim,Apartment,2011,372.7875
+Leitrim,Apartment,2012,362.025
+Leitrim,Apartment,2013,359.9375
+Leitrim,Apartment,2014,377.185
+Leitrim,Apartment,2015,401.07
+Leitrim,Apartment,2016,424.9925
+Leitrim,Apartment,2017,453.9075
+Leitrim,Apartment,2018,494.005
+Leitrim,Apartment,2019,534.385
+Leitrim,Apartment,2020,549.7725
+Leitrim,Apartment,2021,584.3025
+Leitrim,Apartment,2022,686.185
+Leitrim,Apartment,2023,733.51
+Leitrim,Apartment,2024,875.075
+Leitrim,Apartment,2025,959.6125
+Leitrim,Detached house,2008,597.0975000000001
+Leitrim,Detached house,2009,546.5825
+Leitrim,Detached house,2010,498.8375
+Leitrim,Detached house,2011,456.395
+Leitrim,Detached house,2012,435.7575
+Leitrim,Detached house,2013,431.1
+Leitrim,Detached house,2014,449.9175
+Leitrim,Detached house,2015,473.89750000000004
+Leitrim,Detached house,2016,505.2575
+Leitrim,Detached house,2017,516.95
+Leitrim,Detached house,2018,543.6425
+Leitrim,Detached house,2019,566.11
+Leitrim,Detached house,2020,593.5725
+Leitrim,Detached house,2021,604.49
+Leitrim,Detached house,2022,698.0925
+Leitrim,Detached house,2023,789.785
+Leitrim,Detached house,2024,870.2125
+Leitrim,Detached house,2025,989.7875
+Leitrim,Semi detached house,2008,556.69
+Leitrim,Semi detached house,2009,519.35
+Leitrim,Semi detached house,2010,461.7425
+Leitrim,Semi detached house,2011,438.40250000000003
+Leitrim,Semi detached house,2012,413.325
+Leitrim,Semi detached house,2013,408.43
+Leitrim,Semi detached house,2014,419.7075
+Leitrim,Semi detached house,2015,438.6625
+Leitrim,Semi detached house,2016,467.9775
+Leitrim,Semi detached house,2017,515.5575
+Leitrim,Semi detached house,2018,560.2574999999999
+Leitrim,Semi detached house,2019,578.725
+Leitrim,Semi detached house,2020,603.8975
+Leitrim,Semi detached house,2021,648.745
+Leitrim,Semi detached house,2022,729.7049999999999
+Leitrim,Semi detached house,2023,798.87
+Leitrim,Semi detached house,2024,897.3075
+Leitrim,Semi detached house,2025,998.5350000000001
+Leitrim,Terrace house,2009,470.7825
+Leitrim,Terrace house,2010,402.805
+Leitrim,Terrace house,2011,375.415
+Leitrim,Terrace house,2012,362.2975
+Leitrim,Terrace house,2013,369.8125
+Leitrim,Terrace house,2014,361.44
+Leitrim,Terrace house,2015,389.11
+Leitrim,Terrace house,2016,420.8575
+Leitrim,Terrace house,2017,450.7225
+Leitrim,Terrace house,2018,489.6975
+Leitrim,Terrace house,2019,520.48
+Leitrim,Terrace house,2020,541.4875
+Leitrim,Terrace house,2021,588.5174999999999
+Leitrim,Terrace house,2022,677.2975
+Leitrim,Terrace house,2023,756.52
+Leitrim,Terrace house,2024,868.645
+Leitrim,Terrace house,2025,1101.1825000000001
+Limerick,All property types,2008,792.06
+Limerick,All property types,2009,735.0350000000001
+Limerick,All property types,2010,678.0425
+Limerick,All property types,2011,634.525
+Limerick,All property types,2012,630.3175
+Limerick,All property types,2013,616.33
+Limerick,All property types,2014,622.665
+Limerick,All property types,2015,653.2625
+Limerick,All property types,2016,720.83
+Limerick,All property types,2017,808.1825
+Limerick,All property types,2018,896.08
+Limerick,All property types,2019,971.2825
+Limerick,All property types,2020,1006.485
+Limerick,All property types,2021,1040.6725000000001
+Limerick,All property types,2022,1151.1575
+Limerick,All property types,2023,1239.495
+Limerick,All property types,2024,1390.6
+Limerick,All property types,2025,1580.2224999999999
+Limerick,Apartment,2008,775.3199999999999
+Limerick,Apartment,2009,705.6775
+Limerick,Apartment,2010,657.7875
+Limerick,Apartment,2011,584.95
+Limerick,Apartment,2012,589.46
+Limerick,Apartment,2013,563.5275
+Limerick,Apartment,2014,567.4825000000001
+Limerick,Apartment,2015,601.165
+Limerick,Apartment,2016,680.815
+Limerick,Apartment,2017,786.9775
+Limerick,Apartment,2018,867.5425
+Limerick,Apartment,2019,945.78
+Limerick,Apartment,2020,979.1600000000001
+Limerick,Apartment,2021,1000.3225
+Limerick,Apartment,2022,1051.0825
+Limerick,Apartment,2023,1139.9175
+Limerick,Apartment,2024,1298.3275
+Limerick,Apartment,2025,1478.37
+Limerick,Detached house,2008,818.82
+Limerick,Detached house,2009,756.28
+Limerick,Detached house,2010,683.49
+Limerick,Detached house,2011,663.0825
+Limerick,Detached house,2012,665.81
+Limerick,Detached house,2013,667.1125
+Limerick,Detached house,2014,667.14
+Limerick,Detached house,2015,676.725
+Limerick,Detached house,2016,741.0925
+Limerick,Detached house,2017,796.64
+Limerick,Detached house,2018,892.3975
+Limerick,Detached house,2019,971.63
+Limerick,Detached house,2020,1019.4549999999999
+Limerick,Detached house,2021,1045.0
+Limerick,Detached house,2022,1148.4025000000001
+Limerick,Detached house,2023,1224.5375
+Limerick,Detached house,2024,1393.4475
+Limerick,Detached house,2025,1593.3875
+Limerick,Semi detached house,2008,829.6075000000001
+Limerick,Semi detached house,2009,784.64
+Limerick,Semi detached house,2010,718.9749999999999
+Limerick,Semi detached house,2011,699.005
+Limerick,Semi detached house,2012,689.8125
+Limerick,Semi detached house,2013,685.9475
+Limerick,Semi detached house,2014,703.9475
+Limerick,Semi detached house,2015,749.9275
+Limerick,Semi detached house,2016,810.5275
+Limerick,Semi detached house,2017,881.8075
+Limerick,Semi detached house,2018,984.8375000000001
+Limerick,Semi detached house,2019,1054.065
+Limerick,Semi detached house,2020,1095.4925
+Limerick,Semi detached house,2021,1132.59
+Limerick,Semi detached house,2022,1321.6125
+Limerick,Semi detached house,2023,1415.9225000000001
+Limerick,Semi detached house,2024,1565.5675
+Limerick,Semi detached house,2025,1767.42
+Limerick,Terrace house,2008,800.775
+Limerick,Terrace house,2009,743.4525
+Limerick,Terrace house,2010,680.385
+Limerick,Terrace house,2011,672.8225
+Limerick,Terrace house,2012,651.29
+Limerick,Terrace house,2013,616.4825000000001
+Limerick,Terrace house,2014,632.645
+Limerick,Terrace house,2015,657.0825
+Limerick,Terrace house,2016,708.64
+Limerick,Terrace house,2017,770.7425
+Limerick,Terrace house,2018,861.5025
+Limerick,Terrace house,2019,931.7874999999999
+Limerick,Terrace house,2020,968.0775
+Limerick,Terrace house,2021,1024.625
+Limerick,Terrace house,2022,1174.5425
+Limerick,Terrace house,2023,1265.6525000000001
+Limerick,Terrace house,2024,1418.8325
+Limerick,Terrace house,2025,1654.3725
+Longford,All property types,2008,575.35
+Longford,All property types,2009,528.37
+Longford,All property types,2010,471.745
+Longford,All property types,2011,439.975
+Longford,All property types,2012,418.7475
+Longford,All property types,2013,407.775
+Longford,All property types,2014,409.34499999999997
+Longford,All property types,2015,434.0675
+Longford,All property types,2016,469.76750000000004
+Longford,All property types,2017,521.25
+Longford,All property types,2018,576.8399999999999
+Longford,All property types,2019,619.1575
+Longford,All property types,2020,654.525
+Longford,All property types,2021,689.465
+Longford,All property types,2022,759.095
+Longford,All property types,2023,842.12
+Longford,All property types,2024,977.8075
+Longford,All property types,2025,1115.8575
+Longford,Apartment,2008,523.0375
+Longford,Apartment,2009,461.6525
+Longford,Apartment,2010,404.61
+Longford,Apartment,2011,381.2875
+Longford,Apartment,2012,354.3
+Longford,Apartment,2013,340.41
+Longford,Apartment,2014,341.54999999999995
+Longford,Apartment,2015,376.7125
+Longford,Apartment,2016,416.3625
+Longford,Apartment,2017,463.65
+Longford,Apartment,2018,513.2
+Longford,Apartment,2019,560.9525
+Longford,Apartment,2020,598.1375
+Longford,Apartment,2021,652.5275
+Longford,Apartment,2022,731.445
+Longford,Apartment,2023,787.4
+Longford,Apartment,2024,925.6925
+Longford,Apartment,2025,1051.33
+Longford,Detached house,2008,646.36
+Longford,Detached house,2009,598.735
+Longford,Detached house,2010,544.47
+Longford,Detached house,2011,500.625
+Longford,Detached house,2012,486.36
+Longford,Detached house,2013,473.8575
+Longford,Detached house,2014,474.425
+Longford,Detached house,2015,500.22
+Longford,Detached house,2016,532.6975
+Longford,Detached house,2017,581.8075
+Longford,Detached house,2018,643.94
+Longford,Detached house,2019,681.8125
+Longford,Detached house,2020,711.8725
+Longford,Detached house,2021,742.73
+Longford,Detached house,2022,808.855
+Longford,Detached house,2023,905.1125
+Longford,Detached house,2024,1048.28
+Longford,Detached house,2025,1161.1425
+Longford,Semi detached house,2008,594.9
+Longford,Semi detached house,2009,545.1925
+Longford,Semi detached house,2010,490.8625
+Longford,Semi detached house,2011,454.405
+Longford,Semi detached house,2012,426.725
+Longford,Semi detached house,2013,419.8875
+Longford,Semi detached house,2014,422.76250000000005
+Longford,Semi detached house,2015,449.46999999999997
+Longford,Semi detached house,2016,495.71
+Longford,Semi detached house,2017,557.3325
+Longford,Semi detached house,2018,613.17
+Longford,Semi detached house,2019,653.485
+Longford,Semi detached house,2020,678.2125
+Longford,Semi detached house,2021,711.065
+Longford,Semi detached house,2022,778.91
+Longford,Semi detached house,2023,875.2674999999999
+Longford,Semi detached house,2024,997.885
+Longford,Semi detached house,2025,1168.5825
+Longford,Terrace house,2008,564.1825
+Longford,Terrace house,2009,524.075
+Longford,Terrace house,2010,455.61
+Longford,Terrace house,2011,423.9575
+Longford,Terrace house,2012,410.735
+Longford,Terrace house,2013,408.0375
+Longford,Terrace house,2014,406.66999999999996
+Longford,Terrace house,2015,412.6425
+Longford,Terrace house,2016,438.4375
+Longford,Terrace house,2017,490.26
+Longford,Terrace house,2018,558.2574999999999
+Longford,Terrace house,2019,604.78
+Longford,Terrace house,2020,644.6625
+Longford,Terrace house,2021,665.9475
+Longford,Terrace house,2022,712.15
+Longford,Terrace house,2023,808.2825
+Longford,Terrace house,2024,926.2075
+Longford,Terrace house,2025,1058.4575
+Louth,All property types,2008,838.385
+Louth,All property types,2009,750.1225
+Louth,All property types,2010,664.34
+Louth,All property types,2011,636.54
+Louth,All property types,2012,629.01
+Louth,All property types,2013,625.73
+Louth,All property types,2014,650.47
+Louth,All property types,2015,698.2925
+Louth,All property types,2016,769.3125
+Louth,All property types,2017,864.13
+Louth,All property types,2018,965.135
+Louth,All property types,2019,1024.8325
+Louth,All property types,2020,1070.475
+Louth,All property types,2021,1106.095
+Louth,All property types,2022,1158.2
+Louth,All property types,2023,1208.3899999999999
+Louth,All property types,2024,1297.8899999999999
+Louth,All property types,2025,1419.1100000000001
+Louth,Apartment,2008,808.1
+Louth,Apartment,2009,698.9
+Louth,Apartment,2010,602.19
+Louth,Apartment,2011,578.335
+Louth,Apartment,2012,582.2525
+Louth,Apartment,2013,581.24
+Louth,Apartment,2014,602.645
+Louth,Apartment,2015,657.36
+Louth,Apartment,2016,721.17
+Louth,Apartment,2017,817.7225
+Louth,Apartment,2018,910.7325000000001
+Louth,Apartment,2019,957.0999999999999
+Louth,Apartment,2020,996.9
+Louth,Apartment,2021,1027.28
+Louth,Apartment,2022,1082.5900000000001
+Louth,Apartment,2023,1126.105
+Louth,Apartment,2024,1208.96
+Louth,Apartment,2025,1277.105
+Louth,Detached house,2008,987.56
+Louth,Detached house,2009,867.635
+Louth,Detached house,2010,766.665
+Louth,Detached house,2011,736.285
+Louth,Detached house,2012,729.135
+Louth,Detached house,2013,731.0225
+Louth,Detached house,2014,769.42
+Louth,Detached house,2015,818.53
+Louth,Detached house,2016,879.8775
+Louth,Detached house,2017,986.535
+Louth,Detached house,2018,1086.0625
+Louth,Detached house,2019,1164.2575
+Louth,Detached house,2020,1229.665
+Louth,Detached house,2021,1254.315
+Louth,Detached house,2022,1283.7925
+Louth,Detached house,2023,1317.62
+Louth,Detached house,2024,1433.5725
+Louth,Detached house,2025,1641.4775
+Louth,Semi detached house,2008,865.4725
+Louth,Semi detached house,2009,784.2674999999999
+Louth,Semi detached house,2010,707.81
+Louth,Semi detached house,2011,672.7975
+Louth,Semi detached house,2012,662.515
+Louth,Semi detached house,2013,661.735
+Louth,Semi detached house,2014,682.855
+Louth,Semi detached house,2015,733.55
+Louth,Semi detached house,2016,818.795
+Louth,Semi detached house,2017,925.1725
+Louth,Semi detached house,2018,1031.8425
+Louth,Semi detached house,2019,1088.825
+Louth,Semi detached house,2020,1132.7875
+Louth,Semi detached house,2021,1181.9875
+Louth,Semi detached house,2022,1245.4125
+Louth,Semi detached house,2023,1299.7
+Louth,Semi detached house,2024,1392.44
+Louth,Semi detached house,2025,1590.4875
+Louth,Terrace house,2008,796.2425000000001
+Louth,Terrace house,2009,724.5725
+Louth,Terrace house,2010,640.455
+Louth,Terrace house,2011,618.1949999999999
+Louth,Terrace house,2012,602.915
+Louth,Terrace house,2013,600.77
+Louth,Terrace house,2014,624.7175
+Louth,Terrace house,2015,684.1725
+Louth,Terrace house,2016,761.425
+Louth,Terrace house,2017,836.59
+Louth,Terrace house,2018,930.5725
+Louth,Terrace house,2019,999.245
+Louth,Terrace house,2020,1047.3825
+Louth,Terrace house,2021,1090.7125
+Louth,Terrace house,2022,1148.31
+Louth,Terrace house,2023,1214.8025
+Louth,Terrace house,2024,1309.7625
+Louth,Terrace house,2025,1411.3
+Mayo,All property types,2008,651.7675
+Mayo,All property types,2009,631.4775
+Mayo,All property types,2010,589.8325
+Mayo,All property types,2011,555.49
+Mayo,All property types,2012,538.075
+Mayo,All property types,2013,520.075
+Mayo,All property types,2014,519.1624999999999
+Mayo,All property types,2015,528.24
+Mayo,All property types,2016,541.605
+Mayo,All property types,2017,572.2275
+Mayo,All property types,2018,612.1375
+Mayo,All property types,2019,653.1324999999999
+Mayo,All property types,2020,679.335
+Mayo,All property types,2021,712.7725
+Mayo,All property types,2022,783.465
+Mayo,All property types,2023,878.0225
+Mayo,All property types,2024,978.3375
+Mayo,All property types,2025,1101.3925
+Mayo,Apartment,2008,610.7925
+Mayo,Apartment,2009,606.735
+Mayo,Apartment,2010,564.86
+Mayo,Apartment,2011,522.0175
+Mayo,Apartment,2012,509.1775
+Mayo,Apartment,2013,482.585
+Mayo,Apartment,2014,485.495
+Mayo,Apartment,2015,503.205
+Mayo,Apartment,2016,514.775
+Mayo,Apartment,2017,541.3975
+Mayo,Apartment,2018,581.2475
+Mayo,Apartment,2019,625.235
+Mayo,Apartment,2020,654.5925
+Mayo,Apartment,2021,691.32
+Mayo,Apartment,2022,765.3575000000001
+Mayo,Apartment,2023,840.8025
+Mayo,Apartment,2024,944.125
+Mayo,Apartment,2025,1049.17
+Mayo,Detached house,2008,700.065
+Mayo,Detached house,2009,660.7875
+Mayo,Detached house,2010,616.0699999999999
+Mayo,Detached house,2011,577.0749999999999
+Mayo,Detached house,2012,562.305
+Mayo,Detached house,2013,554.2125
+Mayo,Detached house,2014,552.9000000000001
+Mayo,Detached house,2015,554.42
+Mayo,Detached house,2016,570.1375
+Mayo,Detached house,2017,600.9200000000001
+Mayo,Detached house,2018,638.565
+Mayo,Detached house,2019,673.5475
+Mayo,Detached house,2020,695.53
+Mayo,Detached house,2021,732.1175000000001
+Mayo,Detached house,2022,814.675
+Mayo,Detached house,2023,916.5625
+Mayo,Detached house,2024,1010.35
+Mayo,Detached house,2025,1142.9875
+Mayo,Semi detached house,2008,671.2325000000001
+Mayo,Semi detached house,2009,644.2725
+Mayo,Semi detached house,2010,599.155
+Mayo,Semi detached house,2011,568.2425000000001
+Mayo,Semi detached house,2012,547.7175
+Mayo,Semi detached house,2013,532.86
+Mayo,Semi detached house,2014,532.745
+Mayo,Semi detached house,2015,541.9475
+Mayo,Semi detached house,2016,557.495
+Mayo,Semi detached house,2017,590.1025
+Mayo,Semi detached house,2018,634.92
+Mayo,Semi detached house,2019,675.445
+Mayo,Semi detached house,2020,701.1775
+Mayo,Semi detached house,2021,734.855
+Mayo,Semi detached house,2022,796.4925000000001
+Mayo,Semi detached house,2023,908.86
+Mayo,Semi detached house,2024,1014.355
+Mayo,Semi detached house,2025,1151.525
+Mayo,Terrace house,2008,652.84
+Mayo,Terrace house,2009,617.52
+Mayo,Terrace house,2010,580.0125
+Mayo,Terrace house,2011,550.6975
+Mayo,Terrace house,2012,527.25
+Mayo,Terrace house,2013,508.64250000000004
+Mayo,Terrace house,2014,494.71500000000003
+Mayo,Terrace house,2015,509.6625
+Mayo,Terrace house,2016,538.3975
+Mayo,Terrace house,2017,582.1425
+Mayo,Terrace house,2018,609.9300000000001
+Mayo,Terrace house,2019,642.675
+Mayo,Terrace house,2020,672.22
+Mayo,Terrace house,2021,707.54
+Mayo,Terrace house,2022,788.29
+Mayo,Terrace house,2023,885.8775
+Mayo,Terrace house,2024,977.6875
+Mayo,Terrace house,2025,1095.6325
+Meath,All property types,2008,911.9549999999999
+Meath,All property types,2009,823.695
+Meath,All property types,2010,722.5425
+Meath,All property types,2011,689.3
+Meath,All property types,2012,680.37
+Meath,All property types,2013,681.48
+Meath,All property types,2014,719.3675
+Meath,All property types,2015,800.38
+Meath,All property types,2016,889.785
+Meath,All property types,2017,990.4100000000001
+Meath,All property types,2018,1088.7525
+Meath,All property types,2019,1145.4325
+Meath,All property types,2020,1185.0625
+Meath,All property types,2021,1221.94
+Meath,All property types,2022,1260.745
+Meath,All property types,2023,1334.145
+Meath,All property types,2024,1419.9125
+Meath,All property types,2025,1525.7250000000001
+Meath,Apartment,2008,861.72
+Meath,Apartment,2009,770.0425
+Meath,Apartment,2010,654.6524999999999
+Meath,Apartment,2011,632.1575
+Meath,Apartment,2012,619.48
+Meath,Apartment,2013,615.9875
+Meath,Apartment,2014,662.1099999999999
+Meath,Apartment,2015,734.5625
+Meath,Apartment,2016,819.5450000000001
+Meath,Apartment,2017,916.64
+Meath,Apartment,2018,1015.92
+Meath,Apartment,2019,1077.81
+Meath,Apartment,2020,1126.3725
+Meath,Apartment,2021,1156.71
+Meath,Apartment,2022,1177.8775
+Meath,Apartment,2023,1250.4975
+Meath,Apartment,2024,1331.0275
+Meath,Apartment,2025,1436.54
+Meath,Detached house,2008,1041.4575
+Meath,Detached house,2009,903.8475
+Meath,Detached house,2010,804.3199999999999
+Meath,Detached house,2011,762.3025
+Meath,Detached house,2012,741.8025
+Meath,Detached house,2013,761.3325
+Meath,Detached house,2014,797.765
+Meath,Detached house,2015,887.3525
+Meath,Detached house,2016,966.2775
+Meath,Detached house,2017,1066.455
+Meath,Detached house,2018,1148.8075
+Meath,Detached house,2019,1203.4475
+Meath,Detached house,2020,1259.2424999999998
+Meath,Detached house,2021,1305.095
+Meath,Detached house,2022,1350.1325
+Meath,Detached house,2023,1431.42
+Meath,Detached house,2024,1537.5275000000001
+Meath,Detached house,2025,1665.27
+Meath,Semi detached house,2008,955.0675
+Meath,Semi detached house,2009,866.1025
+Meath,Semi detached house,2010,768.135
+Meath,Semi detached house,2011,726.9175
+Meath,Semi detached house,2012,713.18
+Meath,Semi detached house,2013,717.8175
+Meath,Semi detached house,2014,757.835
+Meath,Semi detached house,2015,851.095
+Meath,Semi detached house,2016,952.37
+Meath,Semi detached house,2017,1047.665
+Meath,Semi detached house,2018,1159.9275
+Meath,Semi detached house,2019,1237.3075000000001
+Meath,Semi detached house,2020,1260.16
+Meath,Semi detached house,2021,1306.41
+Meath,Semi detached house,2022,1366.5575
+Meath,Semi detached house,2023,1450.97
+Meath,Semi detached house,2024,1539.96
+Meath,Semi detached house,2025,1651.83
+Meath,Terrace house,2008,920.48
+Meath,Terrace house,2009,826.6575
+Meath,Terrace house,2010,730.4325
+Meath,Terrace house,2011,699.385
+Meath,Terrace house,2012,707.4325
+Meath,Terrace house,2013,700.3725
+Meath,Terrace house,2014,725.425
+Meath,Terrace house,2015,804.8825
+Meath,Terrace house,2016,887.495
+Meath,Terrace house,2017,1008.525
+Meath,Terrace house,2018,1123.42
+Meath,Terrace house,2019,1140.4625
+Meath,Terrace house,2020,1196.1775
+Meath,Terrace house,2021,1239.5124999999998
+Meath,Terrace house,2022,1283.8899999999999
+Meath,Terrace house,2023,1352.52
+Meath,Terrace house,2024,1412.26
+Meath,Terrace house,2025,1576.3275
+Monaghan,All property types,2008,625.5225
+Monaghan,All property types,2009,572.27
+Monaghan,All property types,2010,525.9625
+Monaghan,All property types,2011,506.5475
+Monaghan,All property types,2012,498.235
+Monaghan,All property types,2013,491.275
+Monaghan,All property types,2014,497.9625
+Monaghan,All property types,2015,508.1125
+Monaghan,All property types,2016,536.2275
+Monaghan,All property types,2017,582.3925
+Monaghan,All property types,2018,620.77
+Monaghan,All property types,2019,655.8275
+Monaghan,All property types,2020,670.4725
+Monaghan,All property types,2021,680.4649999999999
+Monaghan,All property types,2022,733.8375
+Monaghan,All property types,2023,815.1275
+Monaghan,All property types,2024,902.4625
+Monaghan,All property types,2025,1018.9075
+Monaghan,Apartment,2008,604.905
+Monaghan,Apartment,2009,558.795
+Monaghan,Apartment,2010,485.1
+Monaghan,Apartment,2011,475.255
+Monaghan,Apartment,2012,485.9125
+Monaghan,Apartment,2013,460.995
+Monaghan,Apartment,2014,464.9775
+Monaghan,Apartment,2015,485.9225
+Monaghan,Apartment,2016,509.3825
+Monaghan,Apartment,2017,537.5275
+Monaghan,Apartment,2018,569.5
+Monaghan,Apartment,2019,616.305
+Monaghan,Apartment,2020,630.585
+Monaghan,Apartment,2021,636.635
+Monaghan,Apartment,2022,711.1575
+Monaghan,Apartment,2023,773.9125
+Monaghan,Apartment,2024,814.6275
+Monaghan,Apartment,2025,895.0625
+Monaghan,Detached house,2008,629.9375
+Monaghan,Detached house,2009,582.0725
+Monaghan,Detached house,2010,556.4649999999999
+Monaghan,Detached house,2011,522.3725
+Monaghan,Detached house,2012,522.285
+Monaghan,Detached house,2013,529.6375
+Monaghan,Detached house,2014,524.795
+Monaghan,Detached house,2015,529.9475
+Monaghan,Detached house,2016,557.6725
+Monaghan,Detached house,2017,601.495
+Monaghan,Detached house,2018,637.02
+Monaghan,Detached house,2019,675.1700000000001
+Monaghan,Detached house,2020,696.6025
+Monaghan,Detached house,2021,711.7475
+Monaghan,Detached house,2022,761.605
+Monaghan,Detached house,2023,859.355
+Monaghan,Detached house,2024,970.925
+Monaghan,Detached house,2025,1088.5925
+Monaghan,Semi detached house,2008,670.13
+Monaghan,Semi detached house,2009,612.31
+Monaghan,Semi detached house,2010,559.6025
+Monaghan,Semi detached house,2011,538.83
+Monaghan,Semi detached house,2012,534.7475
+Monaghan,Semi detached house,2013,521.12
+Monaghan,Semi detached house,2014,514.935
+Monaghan,Semi detached house,2015,539.6975
+Monaghan,Semi detached house,2016,579.9749999999999
+Monaghan,Semi detached house,2017,643.3774999999999
+Monaghan,Semi detached house,2018,689.115
+Monaghan,Semi detached house,2019,714.1424999999999
+Monaghan,Semi detached house,2020,736.98
+Monaghan,Semi detached house,2021,735.8275
+Monaghan,Semi detached house,2022,783.2625
+Monaghan,Semi detached house,2023,857.25
+Monaghan,Semi detached house,2024,965.46
+Monaghan,Semi detached house,2025,1116.105
+Monaghan,Terrace house,2008,627.0975
+Monaghan,Terrace house,2009,560.2975
+Monaghan,Terrace house,2010,511.79
+Monaghan,Terrace house,2011,504.5425
+Monaghan,Terrace house,2012,463.6025
+Monaghan,Terrace house,2013,475.33
+Monaghan,Terrace house,2014,505.57500000000005
+Monaghan,Terrace house,2015,505.77250000000004
+Monaghan,Terrace house,2016,528.8575000000001
+Monaghan,Terrace house,2017,567.345
+Monaghan,Terrace house,2018,609.6925
+Monaghan,Terrace house,2019,647.57
+Monaghan,Terrace house,2020,644.8875
+Monaghan,Terrace house,2021,670.355
+Monaghan,Terrace house,2022,712.8575000000001
+Monaghan,Terrace house,2023,812.3375
+Monaghan,Terrace house,2024,925.485
+Monaghan,Terrace house,2025,1093.5475000000001
+Offaly,All property types,2008,694.1425
+Offaly,All property types,2009,642.6175000000001
+Offaly,All property types,2010,574.5625
+Offaly,All property types,2011,547.14
+Offaly,All property types,2012,539.385
+Offaly,All property types,2013,534.64
+Offaly,All property types,2014,544.335
+Offaly,All property types,2015,566.5075
+Offaly,All property types,2016,594.8375
+Offaly,All property types,2017,648.8175
+Offaly,All property types,2018,706.61
+Offaly,All property types,2019,755.3175
+Offaly,All property types,2020,802.56
+Offaly,All property types,2021,832.0475
+Offaly,All property types,2022,893.1275
+Offaly,All property types,2023,961.1575
+Offaly,All property types,2024,1075.845
+Offaly,All property types,2025,1182.32
+Offaly,Apartment,2008,654.2850000000001
+Offaly,Apartment,2009,582.86
+Offaly,Apartment,2010,516.1675
+Offaly,Apartment,2011,501.295
+Offaly,Apartment,2012,493.53
+Offaly,Apartment,2013,487.7975
+Offaly,Apartment,2014,495.59000000000003
+Offaly,Apartment,2015,505.4225
+Offaly,Apartment,2016,524.0525
+Offaly,Apartment,2017,565.2475
+Offaly,Apartment,2018,622.3525
+Offaly,Apartment,2019,650.3025
+Offaly,Apartment,2020,713.065
+Offaly,Apartment,2021,732.515
+Offaly,Apartment,2022,781.01
+Offaly,Apartment,2023,820.7375
+Offaly,Apartment,2024,980.4925000000001
+Offaly,Apartment,2025,1029.72
+Offaly,Detached house,2008,672.8050000000001
+Offaly,Detached house,2009,681.315
+Offaly,Detached house,2010,607.505
+Offaly,Detached house,2011,576.8025
+Offaly,Detached house,2012,571.3924999999999
+Offaly,Detached house,2013,567.97
+Offaly,Detached house,2014,556.585
+Offaly,Detached house,2015,586.5274999999999
+Offaly,Detached house,2016,617.0775
+Offaly,Detached house,2017,671.135
+Offaly,Detached house,2018,743.085
+Offaly,Detached house,2019,773.7574999999999
+Offaly,Detached house,2020,798.405
+Offaly,Detached house,2021,849.13
+Offaly,Detached house,2022,911.355
+Offaly,Detached house,2023,1034.0525
+Offaly,Detached house,2024,1134.1175
+Offaly,Detached house,2025,1216.0075
+Offaly,Semi detached house,2008,726.44
+Offaly,Semi detached house,2009,660.4175
+Offaly,Semi detached house,2010,602.5775
+Offaly,Semi detached house,2011,572.95
+Offaly,Semi detached house,2012,561.1775
+Offaly,Semi detached house,2013,559.4425
+Offaly,Semi detached house,2014,585.65
+Offaly,Semi detached house,2015,607.2825
+Offaly,Semi detached house,2016,644.5925
+Offaly,Semi detached house,2017,701.2
+Offaly,Semi detached house,2018,756.005
+Offaly,Semi detached house,2019,820.835
+Offaly,Semi detached house,2020,863.4625
+Offaly,Semi detached house,2021,895.0
+Offaly,Semi detached house,2022,954.845
+Offaly,Semi detached house,2023,1038.525
+Offaly,Semi detached house,2024,1139.13
+Offaly,Semi detached house,2025,1275.59
+Offaly,Terrace house,2008,715.065
+Offaly,Terrace house,2009,665.0925
+Offaly,Terrace house,2010,584.2850000000001
+Offaly,Terrace house,2011,540.4225
+Offaly,Terrace house,2012,536.7025
+Offaly,Terrace house,2013,530.01
+Offaly,Terrace house,2014,535.5625
+Offaly,Terrace house,2015,563.9675
+Offaly,Terrace house,2016,593.8075
+Offaly,Terrace house,2017,649.5649999999999
+Offaly,Terrace house,2018,713.8425
+Offaly,Terrace house,2019,788.095
+Offaly,Terrace house,2020,854.3475
+Offaly,Terrace house,2021,898.1125
+Offaly,Terrace house,2022,957.9925
+Offaly,Terrace house,2023,999.3275000000001
+Offaly,Terrace house,2024,1085.3075
+Offaly,Terrace house,2025,1225.4625
+Roscommon,All property types,2008,631.8575000000001
+Roscommon,All property types,2009,570.13
+Roscommon,All property types,2010,515.9825000000001
+Roscommon,All property types,2011,493.9625
+Roscommon,All property types,2012,474.685
+Roscommon,All property types,2013,459.8775
+Roscommon,All property types,2014,466.97
+Roscommon,All property types,2015,473.24
+Roscommon,All property types,2016,491.085
+Roscommon,All property types,2017,538.7075
+Roscommon,All property types,2018,590.215
+Roscommon,All property types,2019,640.0625
+Roscommon,All property types,2020,665.3125
+Roscommon,All property types,2021,708.0925
+Roscommon,All property types,2022,774.93
+Roscommon,All property types,2023,867.6125
+Roscommon,All property types,2024,979.0775
+Roscommon,All property types,2025,1077.2175
+Roscommon,Apartment,2008,571.775
+Roscommon,Apartment,2009,509.49
+Roscommon,Apartment,2010,455.205
+Roscommon,Apartment,2011,436.0575
+Roscommon,Apartment,2012,438.3825
+Roscommon,Apartment,2013,404.4825
+Roscommon,Apartment,2014,410.29499999999996
+Roscommon,Apartment,2015,425.435
+Roscommon,Apartment,2016,435.6975
+Roscommon,Apartment,2017,467.0725
+Roscommon,Apartment,2018,522.6875
+Roscommon,Apartment,2019,570.37
+Roscommon,Apartment,2020,594.975
+Roscommon,Apartment,2021,633.2574999999999
+Roscommon,Apartment,2022,687.7125
+Roscommon,Apartment,2023,764.0075
+Roscommon,Apartment,2024,896.1225000000001
+Roscommon,Apartment,2025,1009.525
+Roscommon,Detached house,2008,672.8125
+Roscommon,Detached house,2009,588.7025
+Roscommon,Detached house,2010,533.475
+Roscommon,Detached house,2011,526.6925
+Roscommon,Detached house,2012,493.90250000000003
+Roscommon,Detached house,2013,483.34
+Roscommon,Detached house,2014,486.6975
+Roscommon,Detached house,2015,496.9275
+Roscommon,Detached house,2016,524.6800000000001
+Roscommon,Detached house,2017,576.43
+Roscommon,Detached house,2018,628.36
+Roscommon,Detached house,2019,668.9125
+Roscommon,Detached house,2020,691.6949999999999
+Roscommon,Detached house,2021,737.59
+Roscommon,Detached house,2022,797.8275
+Roscommon,Detached house,2023,913.2425
+Roscommon,Detached house,2024,1033.4375
+Roscommon,Detached house,2025,1129.455
+Roscommon,Semi detached house,2008,644.6949999999999
+Roscommon,Semi detached house,2009,588.1975
+Roscommon,Semi detached house,2010,536.87
+Roscommon,Semi detached house,2011,507.5475
+Roscommon,Semi detached house,2012,481.6875
+Roscommon,Semi detached house,2013,469.0625
+Roscommon,Semi detached house,2014,480.0925
+Roscommon,Semi detached house,2015,489.03000000000003
+Roscommon,Semi detached house,2016,505.045
+Roscommon,Semi detached house,2017,549.1800000000001
+Roscommon,Semi detached house,2018,597.4775
+Roscommon,Semi detached house,2019,653.3
+Roscommon,Semi detached house,2020,688.0375
+Roscommon,Semi detached house,2021,738.195
+Roscommon,Semi detached house,2022,814.71
+Roscommon,Semi detached house,2023,913.7125
+Roscommon,Semi detached house,2024,1025.345
+Roscommon,Semi detached house,2025,1140.4375
+Roscommon,Terrace house,2008,636.61
+Roscommon,Terrace house,2009,562.255
+Roscommon,Terrace house,2010,487.015
+Roscommon,Terrace house,2011,474.145
+Roscommon,Terrace house,2012,467.04
+Roscommon,Terrace house,2013,455.475
+Roscommon,Terrace house,2014,469.815
+Roscommon,Terrace house,2015,459.5475
+Roscommon,Terrace house,2016,489.3375
+Roscommon,Terrace house,2017,552.2825
+Roscommon,Terrace house,2018,606.905
+Roscommon,Terrace house,2019,657.05
+Roscommon,Terrace house,2020,677.1375
+Roscommon,Terrace house,2021,709.0575
+Roscommon,Terrace house,2022,795.035
+Roscommon,Terrace house,2023,871.9200000000001
+Roscommon,Terrace house,2024,936.5725
+Roscommon,Terrace house,2025,994.5025
+Sligo,All property types,2008,655.1625
+Sligo,All property types,2009,601.005
+Sligo,All property types,2010,553.3125
+Sligo,All property types,2011,556.315
+Sligo,All property types,2012,559.5125
+Sligo,All property types,2013,598.5825
+Sligo,All property types,2014,644.055
+Sligo,All property types,2015,649.78
+Sligo,All property types,2016,639.0375
+Sligo,All property types,2017,636.605
+Sligo,All property types,2018,676.95
+Sligo,All property types,2019,735.895
+Sligo,All property types,2020,737.7025000000001
+Sligo,All property types,2021,765.46
+Sligo,All property types,2022,849.7574999999999
+Sligo,All property types,2023,930.7875
+Sligo,All property types,2024,1020.995
+Sligo,All property types,2025,1134.7575000000002
+Sligo,Apartment,2008,633.4525
+Sligo,Apartment,2009,566.9625
+Sligo,Apartment,2010,510.4
+Sligo,Apartment,2011,531.8775
+Sligo,Apartment,2012,544.62
+Sligo,Apartment,2013,650.9425
+Sligo,Apartment,2014,763.7125
+Sligo,Apartment,2015,676.9975
+Sligo,Apartment,2016,627.7525
+Sligo,Apartment,2017,612.5025
+Sligo,Apartment,2018,638.0125
+Sligo,Apartment,2019,707.3525
+Sligo,Apartment,2020,703.3025
+Sligo,Apartment,2021,743.525
+Sligo,Apartment,2022,798.7625
+Sligo,Apartment,2023,868.3175
+Sligo,Apartment,2024,968.4025
+Sligo,Apartment,2025,1018.4675
+Sligo,Detached house,2008,723.25
+Sligo,Detached house,2009,635.1175
+Sligo,Detached house,2010,606.4275
+Sligo,Detached house,2011,593.895
+Sligo,Detached house,2012,596.0025
+Sligo,Detached house,2013,592.995
+Sligo,Detached house,2014,612.82
+Sligo,Detached house,2015,613.0425
+Sligo,Detached house,2016,625.33
+Sligo,Detached house,2017,666.7375
+Sligo,Detached house,2018,713.345
+Sligo,Detached house,2019,735.2975
+Sligo,Detached house,2020,745.885
+Sligo,Detached house,2021,753.445
+Sligo,Detached house,2022,865.34
+Sligo,Detached house,2023,963.855
+Sligo,Detached house,2024,1025.3325
+Sligo,Detached house,2025,1167.245
+Sligo,Semi detached house,2008,679.3199999999999
+Sligo,Semi detached house,2009,631.91
+Sligo,Semi detached house,2010,583.4549999999999
+Sligo,Semi detached house,2011,577.81
+Sligo,Semi detached house,2012,565.4775
+Sligo,Semi detached house,2013,572.1925
+Sligo,Semi detached house,2014,579.35
+Sligo,Semi detached house,2015,597.89
+Sligo,Semi detached house,2016,643.1600000000001
+Sligo,Semi detached house,2017,662.63
+Sligo,Semi detached house,2018,701.815
+Sligo,Semi detached house,2019,780.2725
+Sligo,Semi detached house,2020,771.4275
+Sligo,Semi detached house,2021,801.64
+Sligo,Semi detached house,2022,909.9825000000001
+Sligo,Semi detached house,2023,989.8575
+Sligo,Semi detached house,2024,1074.915
+Sligo,Semi detached house,2025,1199.3674999999998
+Sligo,Terrace house,2008,654.7975
+Sligo,Terrace house,2009,621.7275
+Sligo,Terrace house,2010,575.1700000000001
+Sligo,Terrace house,2011,561.5074999999999
+Sligo,Terrace house,2012,558.7525
+Sligo,Terrace house,2013,548.8675000000001
+Sligo,Terrace house,2014,558.8575000000001
+Sligo,Terrace house,2015,755.26
+Sligo,Terrace house,2016,686.6425
+Sligo,Terrace house,2017,619.64
+Sligo,Terrace house,2018,674.89
+Sligo,Terrace house,2019,724.465
+Sligo,Terrace house,2020,744.86
+Sligo,Terrace house,2021,765.405
+Sligo,Terrace house,2022,835.6625
+Sligo,Terrace house,2023,949.095
+Sligo,Terrace house,2024,1071.1725
+Sligo,Terrace house,2025,1241.5275000000001
+Tipperary,All property types,2008,672.4449999999999
+Tipperary,All property types,2009,643.8050000000001
+Tipperary,All property types,2010,592.7325000000001
+Tipperary,All property types,2011,570.27
+Tipperary,All property types,2012,551.325
+Tipperary,All property types,2013,538.1575
+Tipperary,All property types,2014,542.5899999999999
+Tipperary,All property types,2015,550.1075
+Tipperary,All property types,2016,568.605
+Tipperary,All property types,2017,604.255
+Tipperary,All property types,2018,641.0374999999999
+Tipperary,All property types,2019,677.4875
+Tipperary,All property types,2020,705.4925
+Tipperary,All property types,2021,730.04
+Tipperary,All property types,2022,788.7225000000001
+Tipperary,All property types,2023,862.4925000000001
+Tipperary,All property types,2024,955.0675
+Tipperary,All property types,2025,1068.185
+Tipperary,Apartment,2008,599.62
+Tipperary,Apartment,2009,574.815
+Tipperary,Apartment,2010,511.4475
+Tipperary,Apartment,2011,487.0325
+Tipperary,Apartment,2012,468.13
+Tipperary,Apartment,2013,453.1475
+Tipperary,Apartment,2014,470.6775
+Tipperary,Apartment,2015,475.5525
+Tipperary,Apartment,2016,494.6125
+Tipperary,Apartment,2017,525.635
+Tipperary,Apartment,2018,557.48
+Tipperary,Apartment,2019,595.7475
+Tipperary,Apartment,2020,614.76
+Tipperary,Apartment,2021,631.4425
+Tipperary,Apartment,2022,696.4300000000001
+Tipperary,Apartment,2023,751.04
+Tipperary,Apartment,2024,842.8175
+Tipperary,Apartment,2025,924.7375
+Tipperary,Detached house,2008,699.3675000000001
+Tipperary,Detached house,2009,690.4775
+Tipperary,Detached house,2010,642.3175
+Tipperary,Detached house,2011,615.975
+Tipperary,Detached house,2012,599.5550000000001
+Tipperary,Detached house,2013,593.02
+Tipperary,Detached house,2014,589.94
+Tipperary,Detached house,2015,593.665
+Tipperary,Detached house,2016,611.04
+Tipperary,Detached house,2017,642.6625
+Tipperary,Detached house,2018,681.4725000000001
+Tipperary,Detached house,2019,716.0025
+Tipperary,Detached house,2020,754.6524999999999
+Tipperary,Detached house,2021,781.96
+Tipperary,Detached house,2022,835.685
+Tipperary,Detached house,2023,929.065
+Tipperary,Detached house,2024,1020.8875
+Tipperary,Detached house,2025,1162.5975
+Tipperary,Semi detached house,2008,718.8075
+Tipperary,Semi detached house,2009,676.8475
+Tipperary,Semi detached house,2010,625.8299999999999
+Tipperary,Semi detached house,2011,597.115
+Tipperary,Semi detached house,2012,585.4475
+Tipperary,Semi detached house,2013,572.335
+Tipperary,Semi detached house,2014,580.22
+Tipperary,Semi detached house,2015,591.065
+Tipperary,Semi detached house,2016,614.3824999999999
+Tipperary,Semi detached house,2017,655.6575
+Tipperary,Semi detached house,2018,698.85
+Tipperary,Semi detached house,2019,734.5925
+Tipperary,Semi detached house,2020,760.0125
+Tipperary,Semi detached house,2021,789.34
+Tipperary,Semi detached house,2022,854.3725
+Tipperary,Semi detached house,2023,942.9024999999999
+Tipperary,Semi detached house,2024,1042.18
+Tipperary,Semi detached house,2025,1173.6775
+Tipperary,Terrace house,2008,655.2
+Tipperary,Terrace house,2009,624.61
+Tipperary,Terrace house,2010,583.0600000000001
+Tipperary,Terrace house,2011,573.235
+Tipperary,Terrace house,2012,529.65
+Tipperary,Terrace house,2013,518.4725000000001
+Tipperary,Terrace house,2014,524.8025
+Tipperary,Terrace house,2015,539.015
+Tipperary,Terrace house,2016,563.6
+Tipperary,Terrace house,2017,603.535
+Tipperary,Terrace house,2018,627.2175
+Tipperary,Terrace house,2019,664.4275
+Tipperary,Terrace house,2020,693.4
+Tipperary,Terrace house,2021,721.775
+Tipperary,Terrace house,2022,788.9075
+Tipperary,Terrace house,2023,857.945
+Tipperary,Terrace house,2024,939.0175
+Tipperary,Terrace house,2025,1050.625
+Waterford,All property types,2008,700.915
+Waterford,All property types,2009,655.36
+Waterford,All property types,2010,596.265
+Waterford,All property types,2011,586.8299999999999
+Waterford,All property types,2012,573.2925
+Waterford,All property types,2013,553.6625
+Waterford,All property types,2014,554.4525
+Waterford,All property types,2015,571.4125
+Waterford,All property types,2016,607.845
+Waterford,All property types,2017,667.505
+Waterford,All property types,2018,734.515
+Waterford,All property types,2019,787.4475
+Waterford,All property types,2020,811.465
+Waterford,All property types,2021,863.03
+Waterford,All property types,2022,933.6775
+Waterford,All property types,2023,1040.1075
+Waterford,All property types,2024,1104.955
+Waterford,All property types,2025,1205.7475
+Waterford,Apartment,2008,661.59
+Waterford,Apartment,2009,612.7075
+Waterford,Apartment,2010,530.53
+Waterford,Apartment,2011,530.3425
+Waterford,Apartment,2012,519.66
+Waterford,Apartment,2013,495.345
+Waterford,Apartment,2014,494.585
+Waterford,Apartment,2015,518.02
+Waterford,Apartment,2016,565.8925
+Waterford,Apartment,2017,625.9399999999999
+Waterford,Apartment,2018,688.28
+Waterford,Apartment,2019,741.075
+Waterford,Apartment,2020,778.415
+Waterford,Apartment,2021,816.9525
+Waterford,Apartment,2022,880.3475
+Waterford,Apartment,2023,945.65
+Waterford,Apartment,2024,990.5
+Waterford,Apartment,2025,1082.3899999999999
+Waterford,Detached house,2008,767.3325
+Waterford,Detached house,2009,734.1775
+Waterford,Detached house,2010,685.5775
+Waterford,Detached house,2011,640.815
+Waterford,Detached house,2012,645.9375
+Waterford,Detached house,2013,621.0649999999999
+Waterford,Detached house,2014,638.1775
+Waterford,Detached house,2015,660.0550000000001
+Waterford,Detached house,2016,670.67
+Waterford,Detached house,2017,744.685
+Waterford,Detached house,2018,825.1075
+Waterford,Detached house,2019,849.315
+Waterford,Detached house,2020,874.36
+Waterford,Detached house,2021,925.8325
+Waterford,Detached house,2022,981.0274999999999
+Waterford,Detached house,2023,1057.8375
+Waterford,Detached house,2024,1155.1425000000002
+Waterford,Detached house,2025,1301.0875
+Waterford,Semi detached house,2008,763.04
+Waterford,Semi detached house,2009,714.5325
+Waterford,Semi detached house,2010,660.725
+Waterford,Semi detached house,2011,639.2825
+Waterford,Semi detached house,2012,621.4300000000001
+Waterford,Semi detached house,2013,612.5625
+Waterford,Semi detached house,2014,618.5425
+Waterford,Semi detached house,2015,631.6425
+Waterford,Semi detached house,2016,676.71
+Waterford,Semi detached house,2017,728.5975
+Waterford,Semi detached house,2018,798.9275
+Waterford,Semi detached house,2019,866.335
+Waterford,Semi detached house,2020,883.705
+Waterford,Semi detached house,2021,948.8375000000001
+Waterford,Semi detached house,2022,1043.8700000000001
+Waterford,Semi detached house,2023,1209.4575
+Waterford,Semi detached house,2024,1252.535
+Waterford,Semi detached house,2025,1341.5475000000001
+Waterford,Terrace house,2008,697.615
+Waterford,Terrace house,2009,642.61
+Waterford,Terrace house,2010,588.47
+Waterford,Terrace house,2011,573.8575
+Waterford,Terrace house,2012,568.0725
+Waterford,Terrace house,2013,543.955
+Waterford,Terrace house,2014,534.0225
+Waterford,Terrace house,2015,559.515
+Waterford,Terrace house,2016,577.1025
+Waterford,Terrace house,2017,618.855
+Waterford,Terrace house,2018,694.2275
+Waterford,Terrace house,2019,734.03
+Waterford,Terrace house,2020,745.995
+Waterford,Terrace house,2021,799.3975
+Waterford,Terrace house,2022,874.905
+Waterford,Terrace house,2023,988.595
+Waterford,Terrace house,2024,1090.1825
+Waterford,Terrace house,2025,1158.5675
+Westmeath,All property types,2008,693.4024999999999
+Westmeath,All property types,2009,632.11
+Westmeath,All property types,2010,585.1725
+Westmeath,All property types,2011,567.0475
+Westmeath,All property types,2012,538.81
+Westmeath,All property types,2013,540.01
+Westmeath,All property types,2014,547.0
+Westmeath,All property types,2015,610.5074999999999
+Westmeath,All property types,2016,633.8975
+Westmeath,All property types,2017,689.3375
+Westmeath,All property types,2018,754.1999999999999
+Westmeath,All property types,2019,810.8575000000001
+Westmeath,All property types,2020,849.3675000000001
+Westmeath,All property types,2021,884.2125
+Westmeath,All property types,2022,950.58
+Westmeath,All property types,2023,1032.8925
+Westmeath,All property types,2024,1140.0875
+Westmeath,All property types,2025,1239.5325
+Westmeath,Apartment,2008,689.64
+Westmeath,Apartment,2009,617.1
+Westmeath,Apartment,2010,572.3475
+Westmeath,Apartment,2011,572.7475
+Westmeath,Apartment,2012,522.0675
+Westmeath,Apartment,2013,530.7125
+Westmeath,Apartment,2014,535.0
+Westmeath,Apartment,2015,641.335
+Westmeath,Apartment,2016,623.2675
+Westmeath,Apartment,2017,678.9775
+Westmeath,Apartment,2018,743.8975
+Westmeath,Apartment,2019,795.74
+Westmeath,Apartment,2020,826.1025
+Westmeath,Apartment,2021,863.37
+Westmeath,Apartment,2022,934.085
+Westmeath,Apartment,2023,995.855
+Westmeath,Apartment,2024,1093.205
+Westmeath,Apartment,2025,1166.8625
+Westmeath,Detached house,2008,724.965
+Westmeath,Detached house,2009,673.0675
+Westmeath,Detached house,2010,612.495
+Westmeath,Detached house,2011,584.235
+Westmeath,Detached house,2012,566.4525
+Westmeath,Detached house,2013,562.8824999999999
+Westmeath,Detached house,2014,574.3774999999999
+Westmeath,Detached house,2015,603.865
+Westmeath,Detached house,2016,654.345
+Westmeath,Detached house,2017,719.755
+Westmeath,Detached house,2018,772.5024999999999
+Westmeath,Detached house,2019,843.7325000000001
+Westmeath,Detached house,2020,879.385
+Westmeath,Detached house,2021,894.5699999999999
+Westmeath,Detached house,2022,996.9425
+Westmeath,Detached house,2023,1098.3575
+Westmeath,Detached house,2024,1177.525
+Westmeath,Detached house,2025,1329.83
+Westmeath,Semi detached house,2008,714.165
+Westmeath,Semi detached house,2009,647.0699999999999
+Westmeath,Semi detached house,2010,600.3575
+Westmeath,Semi detached house,2011,574.8525
+Westmeath,Semi detached house,2012,562.2875
+Westmeath,Semi detached house,2013,557.1525
+Westmeath,Semi detached house,2014,564.505
+Westmeath,Semi detached house,2015,602.2875
+Westmeath,Semi detached house,2016,664.3
+Westmeath,Semi detached house,2017,720.19
+Westmeath,Semi detached house,2018,785.69
+Westmeath,Semi detached house,2019,845.5275
+Westmeath,Semi detached house,2020,890.135
+Westmeath,Semi detached house,2021,930.505
+Westmeath,Semi detached house,2022,985.825
+Westmeath,Semi detached house,2023,1093.255
+Westmeath,Semi detached house,2024,1239.68
+Westmeath,Semi detached house,2025,1320.19
+Westmeath,Terrace house,2008,662.6725
+Westmeath,Terrace house,2009,636.205
+Westmeath,Terrace house,2010,577.395
+Westmeath,Terrace house,2011,535.145
+Westmeath,Terrace house,2012,525.88
+Westmeath,Terrace house,2013,521.625
+Westmeath,Terrace house,2014,530.6175000000001
+Westmeath,Terrace house,2015,567.135
+Westmeath,Terrace house,2016,616.0375
+Westmeath,Terrace house,2017,660.3399999999999
+Westmeath,Terrace house,2018,720.9125
+Westmeath,Terrace house,2019,793.2875
+Westmeath,Terrace house,2020,866.48
+Westmeath,Terrace house,2021,893.0375
+Westmeath,Terrace house,2022,920.6899999999999
+Westmeath,Terrace house,2023,1012.4875
+Westmeath,Terrace house,2024,1170.2525
+Westmeath,Terrace house,2025,1357.52
+Wexford,All property types,2008,712.1875
+Wexford,All property types,2009,665.8725
+Wexford,All property types,2010,616.5125
+Wexford,All property types,2011,591.25
+Wexford,All property types,2012,565.085
+Wexford,All property types,2013,560.785
+Wexford,All property types,2014,562.0675
+Wexford,All property types,2015,579.2475
+Wexford,All property types,2016,611.645
+Wexford,All property types,2017,664.5125
+Wexford,All property types,2018,719.85
+Wexford,All property types,2019,755.965
+Wexford,All property types,2020,776.4875000000001
+Wexford,All property types,2021,804.19
+Wexford,All property types,2022,877.1475
+Wexford,All property types,2023,983.5625
+Wexford,All property types,2024,1082.7325
+Wexford,All property types,2025,1170.73
+Wexford,Apartment,2008,669.5975
+Wexford,Apartment,2009,617.2774999999999
+Wexford,Apartment,2010,563.4875
+Wexford,Apartment,2011,531.225
+Wexford,Apartment,2012,500.94
+Wexford,Apartment,2013,501.8725
+Wexford,Apartment,2014,500.5475
+Wexford,Apartment,2015,512.21
+Wexford,Apartment,2016,541.9275
+Wexford,Apartment,2017,605.56
+Wexford,Apartment,2018,654.0225
+Wexford,Apartment,2019,679.1675
+Wexford,Apartment,2020,701.585
+Wexford,Apartment,2021,736.195
+Wexford,Apartment,2022,800.9075
+Wexford,Apartment,2023,903.535
+Wexford,Apartment,2024,991.88
+Wexford,Apartment,2025,1073.5875
+Wexford,Detached house,2008,761.245
+Wexford,Detached house,2009,706.83
+Wexford,Detached house,2010,666.635
+Wexford,Detached house,2011,642.745
+Wexford,Detached house,2012,611.7525
+Wexford,Detached house,2013,605.05
+Wexford,Detached house,2014,612.7675
+Wexford,Detached house,2015,639.8475
+Wexford,Detached house,2016,680.4875
+Wexford,Detached house,2017,729.7125
+Wexford,Detached house,2018,789.1825
+Wexford,Detached house,2019,825.39
+Wexford,Detached house,2020,848.385
+Wexford,Detached house,2021,872.29
+Wexford,Detached house,2022,968.8725
+Wexford,Detached house,2023,1068.955
+Wexford,Detached house,2024,1170.8875
+Wexford,Detached house,2025,1281.31
+Wexford,Semi detached house,2008,746.495
+Wexford,Semi detached house,2009,697.7875
+Wexford,Semi detached house,2010,642.9325
+Wexford,Semi detached house,2011,625.3675
+Wexford,Semi detached house,2012,600.6025
+Wexford,Semi detached house,2013,599.6575
+Wexford,Semi detached house,2014,596.3025
+Wexford,Semi detached house,2015,608.68
+Wexford,Semi detached house,2016,637.3050000000001
+Wexford,Semi detached house,2017,689.99
+Wexford,Semi detached house,2018,757.145
+Wexford,Semi detached house,2019,796.03
+Wexford,Semi detached house,2020,818.6625
+Wexford,Semi detached house,2021,851.89
+Wexford,Semi detached house,2022,924.465
+Wexford,Semi detached house,2023,1041.3825
+Wexford,Semi detached house,2024,1167.5475000000001
+Wexford,Semi detached house,2025,1274.97
+Wexford,Terrace house,2008,691.515
+Wexford,Terrace house,2009,655.5074999999999
+Wexford,Terrace house,2010,595.255
+Wexford,Terrace house,2011,565.77
+Wexford,Terrace house,2012,542.74
+Wexford,Terrace house,2013,538.9225
+Wexford,Terrace house,2014,541.645
+Wexford,Terrace house,2015,567.1925
+Wexford,Terrace house,2016,602.9275
+Wexford,Terrace house,2017,648.4975
+Wexford,Terrace house,2018,694.8625
+Wexford,Terrace house,2019,745.415
+Wexford,Terrace house,2020,764.72
+Wexford,Terrace house,2021,787.965
+Wexford,Terrace house,2022,860.2
+Wexford,Terrace house,2023,957.115
+Wexford,Terrace house,2024,1038.495
+Wexford,Terrace house,2025,1111.865
+Wicklow,All property types,2008,1101.2725
+Wicklow,All property types,2009,1004.8050000000001
+Wicklow,All property types,2010,893.79
+Wicklow,All property types,2011,851.275
+Wicklow,All property types,2012,834.5074999999999
+Wicklow,All property types,2013,835.895
+Wicklow,All property types,2014,875.6125
+Wicklow,All property types,2015,942.0899999999999
+Wicklow,All property types,2016,1025.8625
+Wicklow,All property types,2017,1115.2075
+Wicklow,All property types,2018,1185.0125
+Wicklow,All property types,2019,1221.7224999999999
+Wicklow,All property types,2020,1269.4075
+Wicklow,All property types,2021,1344.415
+Wicklow,All property types,2022,1388.805
+Wicklow,All property types,2023,1444.56
+Wicklow,All property types,2024,1597.835
+Wicklow,All property types,2025,1714.0900000000001
+Wicklow,Apartment,2008,1078.5725
+Wicklow,Apartment,2009,985.775
+Wicklow,Apartment,2010,848.0825
+Wicklow,Apartment,2011,806.885
+Wicklow,Apartment,2012,800.66
+Wicklow,Apartment,2013,806.5125
+Wicklow,Apartment,2014,847.465
+Wicklow,Apartment,2015,927.7625
+Wicklow,Apartment,2016,1004.54
+Wicklow,Apartment,2017,1079.08
+Wicklow,Apartment,2018,1126.115
+Wicklow,Apartment,2019,1169.9325
+Wicklow,Apartment,2020,1251.17
+Wicklow,Apartment,2021,1377.28
+Wicklow,Apartment,2022,1394.8325
+Wicklow,Apartment,2023,1430.5225
+Wicklow,Apartment,2024,1600.965
+Wicklow,Apartment,2025,1674.0774999999999
+Wicklow,Detached house,2008,1152.7
+Wicklow,Detached house,2009,1059.705
+Wicklow,Detached house,2010,964.6524999999999
+Wicklow,Detached house,2011,951.375
+Wicklow,Detached house,2012,931.405
+Wicklow,Detached house,2013,932.97
+Wicklow,Detached house,2014,961.165
+Wicklow,Detached house,2015,1020.7349999999999
+Wicklow,Detached house,2016,1142.7625
+Wicklow,Detached house,2017,1220.81
+Wicklow,Detached house,2018,1309.245
+Wicklow,Detached house,2019,1361.42
+Wicklow,Detached house,2020,1383.9975
+Wicklow,Detached house,2021,1421.4325
+Wicklow,Detached house,2022,1480.0675
+Wicklow,Detached house,2023,1575.5
+Wicklow,Detached house,2024,1764.5774999999999
+Wicklow,Detached house,2025,1900.9075
+Wicklow,Semi detached house,2008,1168.4650000000001
+Wicklow,Semi detached house,2009,1063.3425
+Wicklow,Semi detached house,2010,947.52
+Wicklow,Semi detached house,2011,903.8975
+Wicklow,Semi detached house,2012,884.1775
+Wicklow,Semi detached house,2013,883.6625
+Wicklow,Semi detached house,2014,921.8525
+Wicklow,Semi detached house,2015,995.3675000000001
+Wicklow,Semi detached house,2016,1071.3175
+Wicklow,Semi detached house,2017,1213.2325
+Wicklow,Semi detached house,2018,1301.9625
+Wicklow,Semi detached house,2019,1330.585
+Wicklow,Semi detached house,2020,1375.17
+Wicklow,Semi detached house,2021,1400.5774999999999
+Wicklow,Semi detached house,2022,1496.9650000000001
+Wicklow,Semi detached house,2023,1607.6975
+Wicklow,Semi detached house,2024,1746.3125
+Wicklow,Semi detached house,2025,1888.7325
+Wicklow,Terrace house,2008,1061.665
+Wicklow,Terrace house,2009,981.3
+Wicklow,Terrace house,2010,877.2225000000001
+Wicklow,Terrace house,2011,811.925
+Wicklow,Terrace house,2012,788.655
+Wicklow,Terrace house,2013,792.6775
+Wicklow,Terrace house,2014,858.325
+Wicklow,Terrace house,2015,918.7725
+Wicklow,Terrace house,2016,984.5025
+Wicklow,Terrace house,2017,1062.8825
+Wicklow,Terrace house,2018,1153.52
+Wicklow,Terrace house,2019,1202.36
+Wicklow,Terrace house,2020,1240.2849999999999
+Wicklow,Terrace house,2021,1315.985
+Wicklow,Terrace house,2022,1361.3325
+Wicklow,Terrace house,2023,1436.27
+Wicklow,Terrace house,2024,1597.7525
+Wicklow,Terrace house,2025,1736.1275
